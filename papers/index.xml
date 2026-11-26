@@ -1,4 +1,18 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Publications on</title><link>https://mhicks.me/papers/</link><description>Recent content in Publications on</description><generator>Hugo</generator><language>en</language><lastBuildDate>Thu, 22 Oct 2026 09:12:36 -0400</lastBuildDate><atom:link href="https://mhicks.me/papers/index.xml" rel="self" type="application/rss+xml"/><item><title>Publication</title><link>https://mhicks.me/papers/mwh-cat.html</link><pubDate>Thu, 22 Oct 2026 09:12:36 -0400</pubDate><guid>https://mhicks.me/papers/mwh-cat.html</guid><description>&lt;html>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Publications on</title><link>https://mhicks.me/papers/</link><description>Recent content in Publications on</description><generator>Hugo</generator><language>en</language><lastBuildDate>Thu, 26 Nov 2026 12:35:36 -0500</lastBuildDate><atom:link href="https://mhicks.me/papers/index.xml" rel="self" type="application/rss+xml"/><item><title>Publication</title><link>https://mhicks.me/papers/chakarov25awsauth.html</link><pubDate>Thu, 26 Nov 2026 12:35:36 -0500</pubDate><guid>https://mhicks.me/papers/chakarov25awsauth.html</guid><description>&lt;p>&lt;font size="+1">&lt;b>Formally Verified Cloud-Scale Authorization&lt;/b>.
+Aleks Chakarov, Jaco Geldenhuys, Matthew Heck, Michael Hicks, Sam
+Huang, Georges-Axel Jaloyan, Anjali Joshi, K. Rustan M. Leino, Mikael Mayer,
+Sean McLaughlin, Akhilesh Mritunjai, Clement Pit-Claudel, Sorawee
+Porncharoenwase, Marianna Rapoport, Cody Roux, Neha Rungta, Robin Salkeld,
+Matthias Schlaipfer, Daniel Schoepe, Johanna Schwartzentruber, Serdar
+Tasiran, Aaron Tomb, Jean-Baptiste Tristan, Emina Torlak, Lucas Wagner,
+Michael W. Whalen, Remy Willems, Tongtong Xiang, Tae Joon Byun, Joshua Cohen,
+Ruijie Fang, Junyoung Jang, Jakob Rath, Hira Taqdees Syeda, Dominik Wagner,
+and Yongwei Yuan.
+In &lt;em>Proceedings of the International Conference on Software
+Engineering (ICSE)&lt;/em>, April 2025.
+&lt;b>Distinguished Paper&lt;/b>.&lt;/font>&lt;p>
+All critical systems must evolve to meet the needs of a growing and diversifying user base. But supporting that evolution is challenging at increasing scale: Maintainers must find a way to ensure that each change does only what is intended, and will not inadvertently change behavior for existing users. This paper presents how we addressed this challenge for a cloud-scale authorization engine, invoked 1 billion times per second, by using formal verification. Over a period of four years, we built a new authorization engine, one that behaves functionally the same as its predecessor, using the verification-aware programming language Dafny. We can now confidently deploy enhancements and optimizations while maintaining the highest assurance of both correctness and backward compatibility. We deployed the new engine in 2024 without incident and customers immediately enjoyed a threefold performance improvement. The methodology we followed to build this new engine was not an off-the-shelf application of an existing verification tool, and this paper presents several key insights: 1) Rather than prove correct the existing engine, written in Java, we found it more effective to write a new engine in Dafny, a language built for verification from the ground up, and then compile the result to Java. 2) To ensure performance, debuggability, and to gain trust from stakeholders, we needed to generate readable, idiomatic Java code, essentially a transliteration of the source Dafny. 3) To ensure that the specification matches the system’s actual behavior, we performed extensive differential and shadow testing throughout the development process, ultimately comparing against 10&lt;sup>1&lt;/sup>5 production samples prior to deployment.&lt;p>
+Our approach demonstrates how formal verification can be effectively applied to evolve critical legacy software at scale.&lt;/p></description></item><item><title>Publication</title><link>https://mhicks.me/papers/mwh-cat.html</link><pubDate>Thu, 26 Nov 2026 12:35:36 -0500</pubDate><guid>https://mhicks.me/papers/mwh-cat.html</guid><description>&lt;html>
 &lt;head>
 &lt;meta http-equiv="content-type" content="text/html; charset=ISO-8859-1">
  &lt;link href="../style.css" rel="stylesheet" type="text/css">
@@ -16,7 +30,7 @@ information sharing while still ensuring integrity and confidentiality
 of data. I have looked at programming language-based techniques --
 new analyses and programming languages -- for ensuring these
 properties.
-&lt;/p></description></item><item><title>Publication</title><link>https://mhicks.me/papers/mwh.html</link><pubDate>Thu, 22 Oct 2026 09:12:36 -0400</pubDate><guid>https://mhicks.me/papers/mwh.html</guid><description>&lt;html>
+&lt;/p></description></item><item><title>Publication</title><link>https://mhicks.me/papers/mwh.html</link><pubDate>Thu, 26 Nov 2026 12:35:36 -0500</pubDate><guid>https://mhicks.me/papers/mwh.html</guid><description>&lt;html>
 &lt;head>
 &lt;meta http-equiv="content-type" content="text/html; charset=ISO-8859-1">
  &lt;link href="../style.css" rel="stylesheet" type="text/css">
@@ -38,6 +52,21 @@ on &lt;a href = "https://dblp.org/pid/h/MichaelWHicks.html">DBLP&lt;/a>, and &lt
  Mohammad Rafieian, Michael Hicks, and Shiyi Wei.
  In &lt;em>Proceedings of the International Conference on Software
  Engineering (ICSE)&lt;/em>, April 2027.
+&lt;/td>
+&lt;/tr>
+&lt;/table>
+&lt;h3>2026&lt;/h3>
+&lt;p>&lt;span style="font-size: 85%">Technical Reports&lt;/span>&lt;p>
+&lt;table style="font-size: 85%">
+&lt;tr valign="top">
+&lt;td align="right" class="bibtexnumber">
+[&lt;a name="ng26pbt">&lt;a href="ng26pbt.html">1&lt;/a>&lt;/a>]
+&lt;/td>
+&lt;td class="bibtexitem">
+&lt;b>Underpinning Property-Based Testing&lt;/b>.
+ Ernest Ng, Segev&amp;nbsp;Elazar Mittelman, Joshua&amp;nbsp;M. Cohen, Katherine Hough,
+ Michael Hicks, and Harrison Goldstein.
+ Technical Report abs/2611.21058, CoRR, November 2026.
 &lt;/td>
 &lt;/tr>
 &lt;/table>
@@ -1976,7 +2005,11 @@ on &lt;a href = "https://dblp.org/pid/h/MichaelWHicks.html">DBLP&lt;/a>, and &lt
  Compilers, and Hardware Support for Transactional Computing (TRANSACT)&lt;/em>, June
  2006.
 &lt;p>&lt;a href="http://www.cs.purdue.edu/homes/jv/events/TRANSACT/transact-06.tgz">
-&lt;a href="http://www.cs.purdue.edu/homes/jv/events/TRANSACT/transact-06.tgz" target="_blank" rel="noopener">http://www.cs.purdue.edu/homes/jv/events/TRANSACT/transact-06.tgz&lt;/a>&lt;/a>.&lt;/p></description></item><item><title>Publication</title><link>https://mhicks.me/papers/rafieian27cgrizz.html</link><pubDate>Thu, 22 Oct 2026 09:12:36 -0400</pubDate><guid>https://mhicks.me/papers/rafieian27cgrizz.html</guid><description>&lt;p>&lt;font size="+1">&lt;b>Agentic Root Cause Reasoning and Localization of Unsoundness in Static
+&lt;a href="http://www.cs.purdue.edu/homes/jv/events/TRANSACT/transact-06.tgz" target="_blank" rel="noopener">http://www.cs.purdue.edu/homes/jv/events/TRANSACT/transact-06.tgz&lt;/a>&lt;/a>.&lt;/p></description></item><item><title>Publication</title><link>https://mhicks.me/papers/ng26pbt.html</link><pubDate>Thu, 26 Nov 2026 12:35:36 -0500</pubDate><guid>https://mhicks.me/papers/ng26pbt.html</guid><description>&lt;p>&lt;font size="+1">&lt;b>Underpinning Property-Based Testing&lt;/b>.
+Ernest Ng, Segev Elazar Mittelman, Joshua M. Cohen, Katherine Hough,
+Michael Hicks, and Harrison Goldstein.
+Technical Report abs/2611.21058, CoRR, November 2026.&lt;/font>&lt;p>
+As the property-based testing community strives to automate challenging parts of the process away from users &amp;mdash; in particular, the construction of generators &amp;mdash; it is critical that we can clearly state what it means for that automation to be correct. We present a new framework for PBT, implemented in the Lean theorem prover, that provides a more solid foundation to build on. Our generators are interpretable: interpreted one way, they can be run efficiently as programs that sample randomness; and interpreted another way, they enable a wide range of correctness proofs, including proofs about distributions that other foundational PBT models do not support. We evaluate our framework extensively, with both small and large benchmarks and case studies, arguing that the extra power brought by distributional proofs is practically important for the next generation of generator automation.&lt;/p></description></item><item><title>Publication</title><link>https://mhicks.me/papers/rafieian27cgrizz.html</link><pubDate>Thu, 22 Oct 2026 09:12:36 -0400</pubDate><guid>https://mhicks.me/papers/rafieian27cgrizz.html</guid><description>&lt;p>&lt;font size="+1">&lt;b>Agentic Root Cause Reasoning and Localization of Unsoundness in Static
 Call Graph Analysis&lt;/b>.
 Mohammad Rafieian, Michael Hicks, and Shiyi Wei.
 In &lt;em>Proceedings of the International Conference on Software
@@ -5210,21 +5243,7 @@ Seminar 14492)&lt;/b>.
 Gilles Barthe, Michael Hicks, Florian Kerschbaum, and Dominique
 Unruh.
 &lt;em>Dagstuhl Reports&lt;/em>, 4(12):29&amp;ndash;47, 2015.&lt;/font>&lt;p>
-Increasingly, modern cryptography (crypto) has moved beyond the problem of secure communication to a broader consideration of securing computation. The past thirty years have seen a steady progression of both theoretical and practical advances in designing cryptographic protocols for problems such as secure multiparty computation, searching and computing on encrypted data, verifiable storage and computation, statistical data privacy, and more. More recently, the programming-languages (PL) community has begun to tackle the same set of problems, but from a different perspective, focusing on issues such as language design (e.g., new features or type systems), formal methods (e.g., model checking, deductive verification, static and dynamic analysis), compiler optimizations, and analyses of side-channel attacks and information leakage. This seminar helped to cross-fertilize ideas between the PL and crypto communities, exploiting the synergies for advancing the development of secure computing, broadly speaking, and fostering new research directions in and across both communities.&lt;/p></description></item><item><title>Publication</title><link>https://mhicks.me/papers/chakarov25awsauth.html</link><pubDate>Sat, 11 Oct 2025 16:07:06 -0400</pubDate><guid>https://mhicks.me/papers/chakarov25awsauth.html</guid><description>&lt;p>&lt;font size="+1">&lt;b>Formally Verified Cloud-Scale Authorization&lt;/b>.
-Aleks Chakarov, Jaco Geldenhuys, Matthew Heck, Michael Hicks, Sam
-Huang, Georges-Axel Jaloyan, Anjali Joshi, K. Rustan M. Leino, Mikael Mayer,
-Sean McLaughlin, Akhilesh Mritunjai, Clement Pit-Claudel, Sorawee
-Porncharoenwase, Marianna Rapoport, Cody Roux, Neha Rungta, Robin Salkeld,
-Matthias Schlaipfer, Daniel Schoepe, Johanna Schwartzentruber, Serdar
-Tasiran, Aaron Tomb, Jean-Baptiste Tristan, Emina Torlak, Lucas Wagner,
-Michael W. Whalen, Remy Willems, Tongtong Xiang, Tae Joon Byun, Joshua Cohen,
-Ruijie Fang, Junyoung Jang, Jakob Rath, Hira Taqdees Syeda, Dominik Wagner,
-and Yongwei Yuan.
-In &lt;em>Proceedings of the International Conference on Software
-Engineering (ICSE)&lt;/em>, April 2025.
-&lt;b>Distinguished Paper&lt;/b>.&lt;/font>&lt;p>
-All critical systems must evolve to meet the needs of a growing and diversifying user base. But supporting that evolution is challenging at increasing scale: Maintainers must find a way to ensure that each change does only what is intended, and will not inadvertently change behavior for existing users. This paper presents how we addressed this challenge for a cloud-scale authorization engine, invoked 1 billion times per second, by using formal verification. Over a period of four years, we built a new authorization engine, one that behaves functionally the same as its predecessor, using the verification-aware programming language Dafny. We can now confidently deploy enhancements and optimizations while maintaining the highest assurance of both correctness and backward compatibility. We deployed the new engine in 2024 without incident and customers immediately enjoyed a threefold performance improvement. The methodology we followed to build this new engine was not an off-the-shelf application of an existing verification tool, and this paper presents several key insights: 1) Rather than prove correct the existing engine, written in Java, we found it more effective to write a new engine in Dafny, a language built for verification from the ground up, and then compile the result to Java. 2) To ensure performance, debuggability, and to gain trust from stakeholders, we needed to generate readable, idiomatic Java code, essentially a transliteration of the source Dafny. 3) To ensure that the specification matches the system&amp;rsquo;s actual behavior, we performed extensive differential and shadow testing throughout the development process, ultimately comparing against 10&lt;sup>1&lt;/sup>5 production samples prior to deployment.&lt;p>
-Our approach demonstrates how formal verification can be effectively applied to evolve critical legacy software at scale.&lt;/p></description></item><item><title>Publication</title><link>https://mhicks.me/papers/coblenz21bronze.html</link><pubDate>Sat, 11 Oct 2025 16:07:06 -0400</pubDate><guid>https://mhicks.me/papers/coblenz21bronze.html</guid><description>&lt;p>&lt;font size="+1">&lt;b>Does the Bronze Garbage Collector Make Rust Easier to Use? A Controlled
+Increasingly, modern cryptography (crypto) has moved beyond the problem of secure communication to a broader consideration of securing computation. The past thirty years have seen a steady progression of both theoretical and practical advances in designing cryptographic protocols for problems such as secure multiparty computation, searching and computing on encrypted data, verifiable storage and computation, statistical data privacy, and more. More recently, the programming-languages (PL) community has begun to tackle the same set of problems, but from a different perspective, focusing on issues such as language design (e.g., new features or type systems), formal methods (e.g., model checking, deductive verification, static and dynamic analysis), compiler optimizations, and analyses of side-channel attacks and information leakage. This seminar helped to cross-fertilize ideas between the PL and crypto communities, exploiting the synergies for advancing the development of secure computing, broadly speaking, and fostering new research directions in and across both communities.&lt;/p></description></item><item><title>Publication</title><link>https://mhicks.me/papers/coblenz21bronze.html</link><pubDate>Sat, 11 Oct 2025 16:07:06 -0400</pubDate><guid>https://mhicks.me/papers/coblenz21bronze.html</guid><description>&lt;p>&lt;font size="+1">&lt;b>Does the Bronze Garbage Collector Make Rust Easier to Use? A Controlled
 Experiment&lt;/b>.
 Michael Coblenz, Michelle Mazurek, and Michael Hicks.
 In &lt;em>Proceedings of the International Conference on Software
