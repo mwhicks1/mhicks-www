@@ -34,7 +34,39 @@ properties.
 
 <tr valign="top">
 <td align="right" class="bibtexnumber">
-[<a name="chakarov25awsauth"><a href="chakarov25awsauth.html">1</a></a>]
+[<a name="torlak25authevaluation"><a href="torlak25authevaluation.html">1</a></a>]
+</td>
+<td class="bibtexitem">
+<b>Authorization Policy Evaluation</b>.
+ Emina Torlak, Darin McAdams, Neha Rungta, Michael&nbsp;W. Hicks,
+  Craig&nbsp;Ryan Disselkoen, Aaron&nbsp;Joseph Eline, John&nbsp;Holman Kastner, Kyle Headley,
+  Anwar Mamat, Richard&nbsp;Matthew McCutchen, Andrew&nbsp;Marshall Wells, Kesha&nbsp;Hanne
+  Hietala, Shaobo He, Mark&nbsp;Edward Stalzer, and Julian Lovelock.
+ Patent US12483595B2, United States Patent and Trademark Office,
+  November 2025.
+
+</td>
+</tr>
+
+
+<tr valign="top">
+<td align="right" class="bibtexnumber">
+[<a name="torlak25authanalysis"><a href="torlak25authanalysis.html">2</a></a>]
+</td>
+<td class="bibtexitem">
+<b>Authorization Policy Analysis</b>.
+ Emina Torlak, Kyle Headley, Michael&nbsp;W. Hicks, Neha Rungta, and
+  Andrew&nbsp;Marshall Wells.
+ Patent US12425455B2, United States Patent and Trademark Office,
+  September 2025.
+
+</td>
+</tr>
+
+
+<tr valign="top">
+<td align="right" class="bibtexnumber">
+[<a name="chakarov25awsauth"><a href="chakarov25awsauth.html">3</a></a>]
 </td>
 <td class="bibtexitem">
 <b>Formally Verified Cloud-Scale Authorization</b>.
@@ -57,7 +89,23 @@ properties.
 
 <tr valign="top">
 <td align="right" class="bibtexnumber">
-[<a name="cutler24cedar"><a href="cutler24cedar.html">2</a></a>]
+[<a name="hicks25authvalidation"><a href="hicks25authvalidation.html">4</a></a>]
+</td>
+<td class="bibtexitem">
+<b>Authorization Policy Validation</b>.
+ Michael&nbsp;W. Hicks, John&nbsp;Holman Kastner, Emina Torlak, Richard&nbsp;Matthew
+  McCutchen, Darin McAdams, Neha Rungta, Aaron&nbsp;Joseph Eline, Joseph&nbsp;Wallace
+  Cutler, and Eleftherios Ioannidis.
+ Patent Application US20240179182A1, United States Patent and
+  Trademark Office, March 2025.
+
+</td>
+</tr>
+
+
+<tr valign="top">
+<td align="right" class="bibtexnumber">
+[<a name="cutler24cedar"><a href="cutler24cedar.html">5</a></a>]
 </td>
 <td class="bibtexitem">
 <b>Cedar: A New Language for Expressive, Fast, Safe, and Analyzable
@@ -75,7 +123,7 @@ properties.
 
 <tr valign="top">
 <td align="right" class="bibtexnumber">
-[<a name="sweet23symphony"><a href="sweet23symphony.html">3</a></a>]
+[<a name="sweet23symphony"><a href="sweet23symphony.html">6</a></a>]
 </td>
 <td class="bibtexitem">
 <b>Symphony: Expressive Secure Multiparty Computation with Coordination</b>.
@@ -89,7 +137,7 @@ properties.
 
 <tr valign="top">
 <td align="right" class="bibtexnumber">
-[<a name="fulton22contest"><a href="fulton22contest.html">4</a></a>]
+[<a name="fulton22contest"><a href="fulton22contest.html">7</a></a>]
 </td>
 <td class="bibtexitem">
 <b>Understanding the how and the why: Exploring secure development practices
@@ -105,7 +153,7 @@ properties.
 
 <tr valign="top">
 <td align="right" class="bibtexnumber">
-[<a name="darais21symphony"><a href="darais21symphony.html">5</a></a>]
+[<a name="darais21symphony"><a href="darais21symphony.html">8</a></a>]
 </td>
 <td class="bibtexitem">
 <b>Symphony: A Concise Language Model for MPC</b>.
@@ -120,7 +168,7 @@ properties.
 
 <tr valign="top">
 <td align="right" class="bibtexnumber">
-[<a name="sweet20odsnotpmto"><a href="sweet20odsnotpmto.html">6</a></a>]
+[<a name="sweet20odsnotpmto"><a href="sweet20odsnotpmto.html">9</a></a>]
 </td>
 <td class="bibtexitem">
 <b>Short Paper: Probabilistically Almost-Oblivious Computation</b>.
@@ -134,7 +182,7 @@ properties.
 
 <tr valign="top">
 <td align="right" class="bibtexnumber">
-[<a name="votipka19bibifiqual"><a href="votipka19bibifiqual.html">7</a></a>]
+[<a name="votipka19bibifiqual"><a href="votipka19bibifiqual.html">10</a></a>]
 </td>
 <td class="bibtexitem">
 <b>Understanding security mistakes developers make: Qualitative analysis from
@@ -151,7 +199,7 @@ properties.
 
 <tr valign="top">
 <td align="right" class="bibtexnumber">
-[<a name="parker20bibifi"><a href="parker20bibifi.html">8</a></a>]
+[<a name="parker20bibifi"><a href="parker20bibifi.html">11</a></a>]
 </td>
 <td class="bibtexitem">
 <b>Build It, Break It, Fix It: Contesting Secure Development</b>.
@@ -166,7 +214,7 @@ properties.
 
 <tr valign="top">
 <td align="right" class="bibtexnumber">
-[<a name="darais20obliv"><a href="darais20obliv.html">9</a></a>]
+[<a name="darais20obliv"><a href="darais20obliv.html">12</a></a>]
 </td>
 <td class="bibtexitem">
 <b>A Language for Probabilistically Oblivious Computation</b>.
@@ -180,7 +228,7 @@ properties.
 
 <tr valign="top">
 <td align="right" class="bibtexnumber">
-[<a name="wysstar18wysstar"><a href="wysstar18wysstar.html">10</a></a>]
+[<a name="wysstar18wysstar"><a href="wysstar18wysstar.html">13</a></a>]
 </td>
 <td class="bibtexitem">
 <b>Wys<sup>*</sup>: A DSL for Verified Secure Multi-party Computations</b>.
@@ -194,7 +242,7 @@ properties.
 
 <tr valign="top">
 <td align="right" class="bibtexnumber">
-[<a name="parker19lweb"><a href="parker19lweb.html">11</a></a>]
+[<a name="parker19lweb"><a href="parker19lweb.html">14</a></a>]
 </td>
 <td class="bibtexitem">
 <b>LWeb: Information Flow Security for Multi-Tier Web Applications</b>.
@@ -208,7 +256,7 @@ properties.
 
 <tr valign="top">
 <td align="right" class="bibtexnumber">
-[<a name="sweet18prob"><a href="sweet18prob.html">12</a></a>]
+[<a name="sweet18prob"><a href="sweet18prob.html">15</a></a>]
 </td>
 <td class="bibtexitem">
 <b>What's the Over/Under? Probabilistic Bounds on Information Leakage</b>.
@@ -223,7 +271,7 @@ properties.
 
 <tr valign="top">
 <td align="right" class="bibtexnumber">
-[<a name="hicks17plas"><a href="hicks17plas.html">13</a></a>]
+[<a name="hicks17plas"><a href="hicks17plas.html">16</a></a>]
 </td>
 <td class="bibtexitem">
 <b>Languages for Oblivious Computation</b>.
@@ -237,7 +285,7 @@ properties.
 
 <tr valign="top">
 <td align="right" class="bibtexnumber">
-[<a name="alvim17strat"><a href="alvim17strat.html">14</a></a>]
+[<a name="alvim17strat"><a href="alvim17strat.html">17</a></a>]
 </td>
 <td class="bibtexitem">
 <b>Quantifying vulnerability of secret generation using hyper-distributions</b>.
@@ -253,7 +301,7 @@ properties.
 
 <tr valign="top">
 <td align="right" class="bibtexnumber">
-[<a name="ruef2016bibifi"><a href="ruef2016bibifi.html">15</a></a>]
+[<a name="ruef2016bibifi"><a href="ruef2016bibifi.html">18</a></a>]
 </td>
 <td class="bibtexitem">
 <b>Build It, Break It, Fix It: Contesting Secure Development</b>.
@@ -268,7 +316,7 @@ properties.
 
 <tr valign="top">
 <td align="right" class="bibtexnumber">
-[<a name="ruef15bibifi"><a href="ruef15bibifi.html">16</a></a>]
+[<a name="ruef15bibifi"><a href="ruef15bibifi.html">19</a></a>]
 </td>
 <td class="bibtexitem">
 <b>Build It Break It: Measuring and Comparing Development Security</b>.
@@ -283,7 +331,7 @@ properties.
 
 <tr valign="top">
 <td align="right" class="bibtexnumber">
-[<a name="liu15ghostrider"><a href="liu15ghostrider.html">17</a></a>]
+[<a name="liu15ghostrider"><a href="liu15ghostrider.html">20</a></a>]
 </td>
 <td class="bibtexitem">
 <b>GhostRider: A Hardware-Software System for Memory Trace Oblivious
@@ -301,7 +349,7 @@ properties.
 
 <tr valign="top">
 <td align="right" class="bibtexnumber">
-[<a name="ruef15bibifiNW"><a href="ruef15bibifiNW.html">18</a></a>]
+[<a name="ruef15bibifiNW"><a href="ruef15bibifiNW.html">21</a></a>]
 </td>
 <td class="bibtexitem">
 <b>Build it, break it, fix it: Competing to build secure systems</b>.
@@ -314,7 +362,7 @@ properties.
 
 <tr valign="top">
 <td align="right" class="bibtexnumber">
-[<a name="mardziel14qifgl"><a href="mardziel14qifgl.html">19</a></a>]
+[<a name="mardziel14qifgl"><a href="mardziel14qifgl.html">22</a></a>]
 </td>
 <td class="bibtexitem">
 <b>Adversary Gain vs. Defender Loss in Quantified Information Flow</b>.
@@ -328,7 +376,7 @@ properties.
 
 <tr valign="top">
 <td align="right" class="bibtexnumber">
-[<a name="rastogi14wysteria"><a href="rastogi14wysteria.html">20</a></a>]
+[<a name="rastogi14wysteria"><a href="rastogi14wysteria.html">23</a></a>]
 </td>
 <td class="bibtexitem">
 <b>Wysteria: A Programming Language for Generic, Mixed-Mode Multiparty
@@ -343,7 +391,7 @@ properties.
 
 <tr valign="top">
 <td align="right" class="bibtexnumber">
-[<a name="mardziel14time"><a href="mardziel14time.html">21</a></a>]
+[<a name="mardziel14time"><a href="mardziel14time.html">24</a></a>]
 </td>
 <td class="bibtexitem">
 <b>Quantifying Information Flow for Dynamic Secrets</b>.
@@ -357,7 +405,7 @@ properties.
 
 <tr valign="top">
 <td align="right" class="bibtexnumber">
-[<a name="liu14scram"><a href="liu14scram.html">22</a></a>]
+[<a name="liu14scram"><a href="liu14scram.html">25</a></a>]
 </td>
 <td class="bibtexitem">
 <b>Automating Efficient RAM-Model Secure Computation</b>.
@@ -371,7 +419,7 @@ properties.
 
 <tr valign="top">
 <td align="right" class="bibtexnumber">
-[<a name="miller14gpads"><a href="miller14gpads.html">23</a></a>]
+[<a name="miller14gpads"><a href="miller14gpads.html">26</a></a>]
 </td>
 <td class="bibtexitem">
 <b>Authenticated Data Structures, Generically</b>.
@@ -385,7 +433,7 @@ properties.
 
 <tr valign="top">
 <td align="right" class="bibtexnumber">
-[<a name="mardziel13belieflong"><a href="mardziel13belieflong.html">24</a></a>]
+[<a name="mardziel13belieflong"><a href="mardziel13belieflong.html">27</a></a>]
 </td>
 <td class="bibtexitem">
 <b>Dynamic Enforcement of Knowledge-based Security Policies using
@@ -399,7 +447,7 @@ properties.
 
 <tr valign="top">
 <td align="right" class="bibtexnumber">
-[<a name="mardziel13belief"><a href="mardziel13belief.html">25</a></a>]
+[<a name="mardziel13belief"><a href="mardziel13belief.html">28</a></a>]
 </td>
 <td class="bibtexitem">
 <b>Knowledge inference for optimizing and enforcing secure computations</b>.
@@ -416,7 +464,7 @@ properties.
 
 <tr valign="top">
 <td align="right" class="bibtexnumber">
-[<a name="rastogi13knowledge"><a href="rastogi13knowledge.html">26</a></a>]
+[<a name="rastogi13knowledge"><a href="rastogi13knowledge.html">29</a></a>]
 </td>
 <td class="bibtexitem">
 <b>Knowledge Inference for Optimizing Secure Multi-party Computation</b>.
@@ -430,7 +478,7 @@ properties.
 
 <tr valign="top">
 <td align="right" class="bibtexnumber">
-[<a name="liu13oblivious"><a href="liu13oblivious.html">27</a></a>]
+[<a name="liu13oblivious"><a href="liu13oblivious.html">30</a></a>]
 </td>
 <td class="bibtexitem">
 <b>Memory Trace Oblivious Program Execution</b>.
@@ -446,7 +494,7 @@ properties.
 
 <tr valign="top">
 <td align="right" class="bibtexnumber">
-[<a name="srivatsa12mobility"><a href="srivatsa12mobility.html">28</a></a>]
+[<a name="srivatsa12mobility"><a href="srivatsa12mobility.html">31</a></a>]
 </td>
 <td class="bibtexitem">
 <b>Deanonymizing Mobility Traces: Using a Social Network as a Side-Channel</b>.
@@ -460,7 +508,7 @@ properties.
 
 <tr valign="top">
 <td align="right" class="bibtexnumber">
-[<a name="mardziel12smc"><a href="mardziel12smc.html">29</a></a>]
+[<a name="mardziel12smc"><a href="mardziel12smc.html">32</a></a>]
 </td>
 <td class="bibtexitem">
 <b>Knowledge-Oriented Secure Multiparty Computation</b>.
@@ -474,7 +522,7 @@ properties.
 
 <tr valign="top">
 <td align="right" class="bibtexnumber">
-[<a name="mardziel11belief"><a href="mardziel11belief.html">30</a></a>]
+[<a name="mardziel11belief"><a href="mardziel11belief.html">33</a></a>]
 </td>
 <td class="bibtexitem">
 <b>Dynamic Enforcement of Knowledge-based Security Policies</b>.
@@ -488,7 +536,7 @@ properties.
 
 <tr valign="top">
 <td align="right" class="bibtexnumber">
-[<a name="mardziel10acita"><a href="mardziel10acita.html">31</a></a>]
+[<a name="mardziel10acita"><a href="mardziel10acita.html">34</a></a>]
 </td>
 <td class="bibtexitem">
 <b>Secure sharing in distributed information management applications:
@@ -504,7 +552,7 @@ properties.
 
 <tr valign="top">
 <td align="right" class="bibtexnumber">
-[<a name="corcoran09selinks"><a href="corcoran09selinks.html">32</a></a>]
+[<a name="corcoran09selinks"><a href="corcoran09selinks.html">35</a></a>]
 </td>
 <td class="bibtexitem">
 <b>Cross-tier, Label-based Security Enforcement for Web Applications</b>.
@@ -518,7 +566,7 @@ properties.
 
 <tr valign="top">
 <td align="right" class="bibtexnumber">
-[<a name="king08implicit"><a href="king08implicit.html">33</a></a>]
+[<a name="king08implicit"><a href="king08implicit.html">36</a></a>]
 </td>
 <td class="bibtexitem">
 <b>Implicit Flows: Can't live with 'em, can't live without 'em</b>.
@@ -534,7 +582,7 @@ properties.
 
 <tr valign="top">
 <td align="right" class="bibtexnumber">
-[<a name="swamy08air"><a href="swamy08air.html">34</a></a>]
+[<a name="swamy08air"><a href="swamy08air.html">37</a></a>]
 </td>
 <td class="bibtexitem">
 <b>Verified Enforcement of Stateful Information Release Policies</b>.
@@ -548,7 +596,7 @@ properties.
 
 <tr valign="top">
 <td align="right" class="bibtexnumber">
-[<a name="swamy08fable"><a href="swamy08fable.html">35</a></a>]
+[<a name="swamy08fable"><a href="swamy08fable.html">38</a></a>]
 </td>
 <td class="bibtexitem">
 <b>Fable: A Language for Enforcing User-defined Security Policies</b>.
@@ -562,7 +610,7 @@ properties.
 
 <tr valign="top">
 <td align="right" class="bibtexnumber">
-[<a name="corcoran07provenance"><a href="corcoran07provenance.html">36</a></a>]
+[<a name="corcoran07provenance"><a href="corcoran07provenance.html">39</a></a>]
 </td>
 <td class="bibtexitem">
 <b>Combining Provenance and Security Policies in a Web-based Document
@@ -578,7 +626,7 @@ properties.
 
 <tr valign="top">
 <td align="right" class="bibtexnumber">
-[<a name="petroni07sbcfi"><a href="petroni07sbcfi.html">37</a></a>]
+[<a name="petroni07sbcfi"><a href="petroni07sbcfi.html">40</a></a>]
 </td>
 <td class="bibtexitem">
 <b>Automated Detection of Persistent Kernel Control-Flow Attacks</b>.
@@ -592,7 +640,7 @@ properties.
 
 <tr valign="top">
 <td align="right" class="bibtexnumber">
-[<a name="swamy07milcom"><a href="swamy07milcom.html">38</a></a>]
+[<a name="swamy07milcom"><a href="swamy07milcom.html">41</a></a>]
 </td>
 <td class="bibtexitem">
 <b>Verified Enforcement of Security Policies for Cross-Domain Information
@@ -607,7 +655,7 @@ properties.
 
 <tr valign="top">
 <td align="right" class="bibtexnumber">
-[<a name="jim07beep"><a href="jim07beep.html">39</a></a>]
+[<a name="jim07beep"><a href="jim07beep.html">42</a></a>]
 </td>
 <td class="bibtexitem">
 <b>Defeating Scripting Attacks with Browser-Enforced Embedded Policies</b>.
@@ -621,7 +669,7 @@ properties.
 
 <tr valign="top">
 <td align="right" class="bibtexnumber">
-[<a name="swamy06rx"><a href="swamy06rx.html">40</a></a>]
+[<a name="swamy06rx"><a href="swamy06rx.html">43</a></a>]
 </td>
 <td class="bibtexitem">
 <b>Managing Policy Updates in Security-Typed Languages</b>.
@@ -635,7 +683,7 @@ properties.
 
 <tr valign="top">
 <td align="right" class="bibtexnumber">
-[<a name="hicks06trusted"><a href="hicks06trusted.html">41</a></a>]
+[<a name="hicks06trusted"><a href="hicks06trusted.html">44</a></a>]
 </td>
 <td class="bibtexitem">
 <b>Trusted Declassification: high-level policy for a security-typed
@@ -650,7 +698,7 @@ properties.
 
 <tr valign="top">
 <td align="right" class="bibtexnumber">
-[<a name="hicks05secupdate"><a href="hicks05secupdate.html">42</a></a>]
+[<a name="hicks05secupdate"><a href="hicks05secupdate.html">45</a></a>]
 </td>
 <td class="bibtexitem">
 <b>Dynamic Updating of Information-Flow Policies</b>.
@@ -664,7 +712,7 @@ properties.
 
 <tr valign="top">
 <td align="right" class="bibtexnumber">
-[<a name="HicksKS03"><a href="HicksKS03.html">43</a></a>]
+[<a name="HicksKS03"><a href="HicksKS03.html">46</a></a>]
 </td>
 <td class="bibtexitem">
 <b>A Secure PLAN</b>.
@@ -2009,7 +2057,23 @@ of software.
 
 <tr valign="top">
 <td align="right" class="bibtexnumber">
-[<a name="wei18evaluating"><a href="wei18evaluating.html">2</a></a>]
+[<a name="hicks22srccodemodels"><a href="hicks22srccodemodels.html">2</a></a>]
+</td>
+<td class="bibtexitem">
+<b>Automated Generation of Source Code Models from Machine Code for Code
+  Analysis</b>.
+ Michael&nbsp;W. Hicks, B.&nbsp;S. Lavender, Anwar Mamat, and Ian&nbsp;Nicholas
+  Sweet.
+ Patent US11321218B1, United States Patent and Trademark Office, May
+  2022.
+
+</td>
+</tr>
+
+
+<tr valign="top">
+<td align="right" class="bibtexnumber">
+[<a name="wei18evaluating"><a href="wei18evaluating.html">3</a></a>]
 </td>
 <td class="bibtexitem">
 <b>Evaluating Design Tradeoffs in Numeric Static Analysis for Java</b>.
@@ -2024,7 +2088,7 @@ of software.
 
 <tr valign="top">
 <td align="right" class="bibtexnumber">
-[<a name="ngyuen17numinv"><a href="ngyuen17numinv.html">3</a></a>]
+[<a name="ngyuen17numinv"><a href="ngyuen17numinv.html">4</a></a>]
 </td>
 <td class="bibtexitem">
 <b>A Counterexample-guided Approach to Finding Numerical Invariants</b>.
@@ -2039,7 +2103,7 @@ of software.
 
 <tr valign="top">
 <td align="right" class="bibtexnumber">
-[<a name="antopoulous17blazer"><a href="antopoulous17blazer.html">4</a></a>]
+[<a name="antopoulous17blazer"><a href="antopoulous17blazer.html">5</a></a>]
 </td>
 <td class="bibtexitem">
 <b>Decomposition Instead of Self-Composition for Proving the Absence of
@@ -2055,7 +2119,7 @@ of software.
 
 <tr valign="top">
 <td align="right" class="bibtexnumber">
-[<a name="hicks14polymonad"><a href="hicks14polymonad.html">5</a></a>]
+[<a name="hicks14polymonad"><a href="hicks14polymonad.html">6</a></a>]
 </td>
 <td class="bibtexitem">
 <b>Polymonadic Programming</b>.
@@ -2070,7 +2134,7 @@ of software.
 
 <tr valign="top">
 <td align="right" class="bibtexnumber">
-[<a name="swamy11monad"><a href="swamy11monad.html">6</a></a>]
+[<a name="swamy11monad"><a href="swamy11monad.html">7</a></a>]
 </td>
 <td class="bibtexitem">
 <b>Lightweight Monadic Programming in ML</b>.
@@ -2084,7 +2148,7 @@ of software.
 
 <tr valign="top">
 <td align="right" class="bibtexnumber">
-[<a name="ma11directed"><a href="ma11directed.html">7</a></a>]
+[<a name="ma11directed"><a href="ma11directed.html">8</a></a>]
 </td>
 <td class="bibtexitem">
 <b>Directed Symbolic Execution</b>.
@@ -2099,7 +2163,7 @@ of software.
 
 <tr valign="top">
 <td align="right" class="bibtexnumber">
-[<a name="guts11coco"><a href="guts11coco.html">8</a></a>]
+[<a name="guts11coco"><a href="guts11coco.html">9</a></a>]
 </td>
 <td class="bibtexitem">
 <b>A demo of Coco: a compiler for monadic coercions in ML</b>.
@@ -2112,7 +2176,7 @@ of software.
 
 <tr valign="top">
 <td align="right" class="bibtexnumber">
-[<a name="an11rubydust"><a href="an11rubydust.html">9</a></a>]
+[<a name="an11rubydust"><a href="an11rubydust.html">10</a></a>]
 </td>
 <td class="bibtexitem">
 <b>Dynamic Inference of Static Types for Ruby</b>.
@@ -2127,7 +2191,7 @@ of software.
 
 <tr valign="top">
 <td align="right" class="bibtexnumber">
-[<a name="an2011position"><a href="an2011position.html">10</a></a>]
+[<a name="an2011position"><a href="an2011position.html">11</a></a>]
 </td>
 <td class="bibtexitem">
 <b>Position Paper: Dynamically Inferred Types for Dynamic Languages</b>.
@@ -2142,7 +2206,7 @@ of software.
 
 <tr valign="top">
 <td align="right" class="bibtexnumber">
-[<a name="meister10cir"><a href="meister10cir.html">11</a></a>]
+[<a name="meister10cir"><a href="meister10cir.html">12</a></a>]
 </td>
 <td class="bibtexitem">
 <b>Serializing C intermediate representations for efficient and portable
@@ -2157,7 +2221,7 @@ of software.
 
 <tr valign="top">
 <td align="right" class="bibtexnumber">
-[<a name="furr09ril"><a href="furr09ril.html">12</a></a>]
+[<a name="furr09ril"><a href="furr09ril.html">13</a></a>]
 </td>
 <td class="bibtexitem">
 <b>The Ruby Intermediate Language</b>.
@@ -2172,7 +2236,7 @@ of software.
 
 <tr valign="top">
 <td align="right" class="bibtexnumber">
-[<a name="swamy09coercion"><a href="swamy09coercion.html">13</a></a>]
+[<a name="swamy09coercion"><a href="swamy09coercion.html">14</a></a>]
 </td>
 <td class="bibtexitem">
 <b>A Theory of Typed Coercions and its Applications</b>.
@@ -2186,7 +2250,7 @@ of software.
 
 <tr valign="top">
 <td align="right" class="bibtexnumber">
-[<a name="furr09stop"><a href="furr09stop.html">14</a></a>]
+[<a name="furr09stop"><a href="furr09stop.html">15</a></a>]
 </td>
 <td class="bibtexitem">
 <b>Tests to the Left of Me, Types to the Right: How Not to Get Stuck in the
@@ -2202,7 +2266,7 @@ of software.
 
 <tr valign="top">
 <td align="right" class="bibtexnumber">
-[<a name="furr08druby"><a href="furr08druby.html">15</a></a>]
+[<a name="furr08druby"><a href="furr08druby.html">16</a></a>]
 </td>
 <td class="bibtexitem">
 <b>Static Type Inference for Ruby</b>.
@@ -2218,7 +2282,7 @@ of software.
 
 <tr valign="top">
 <td align="right" class="bibtexnumber">
-[<a name="pratikakis08context"><a href="pratikakis08context.html">16</a></a>]
+[<a name="pratikakis08context"><a href="pratikakis08context.html">17</a></a>]
 </td>
 <td class="bibtexitem">
 <b>Formalizing Soundness of Contextual Effects</b>.
@@ -2235,7 +2299,7 @@ of software.
 
 <tr valign="top">
 <td align="right" class="bibtexnumber">
-[<a name="foster07improving"><a href="foster07improving.html">17</a></a>]
+[<a name="foster07improving"><a href="foster07improving.html">18</a></a>]
 </td>
 <td class="bibtexitem">
 <b>Improving Software Quality with Static Analysis</b>.
@@ -2249,7 +2313,7 @@ of software.
 
 <tr valign="top">
 <td align="right" class="bibtexnumber">
-[<a name="pratikakis06exists"><a href="pratikakis06exists.html">18</a></a>]
+[<a name="pratikakis06exists"><a href="pratikakis06exists.html">19</a></a>]
 </td>
 <td class="bibtexitem">
 <b>Existential Label Flow Inference via CFL Reachability</b>.

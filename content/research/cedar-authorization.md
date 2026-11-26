@@ -49,6 +49,14 @@ Cedar pioneered an approach we call **verification-guided development**, which c
 - **Talk**: [Amazon's Formal Methods Journey](https://www.youtube.com/watch?v=ZuPGZ3W-ITA) (DARPA Resilience Meeting, 2025)
   Presents formal methods as used at Amazon, including Cedar's use of VGD
 
+## Patents
+
+Work on Cedar and its authorization engine has also produced several patents:
+
+- **[Authorization Policy Evaluation](/papers/torlak25authevaluation.html)** (US12483595B2, 2025)
+- **[Authorization Policy Analysis](/papers/torlak25authanalysis.html)** (US12425455B2, 2025)
+- **[Authorization Policy Validation](/papers/hicks25authvalidation.html)** (US20240179182A1, 2025)
+
 ## Future Directions
 
 - Extending Cedar's expressiveness while maintaining analyzability

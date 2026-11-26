@@ -63,7 +63,39 @@ on <a href = "https://dblp.org/pid/h/MichaelWHicks.html">DBLP</a>, and <a href =
 
 <tr valign="top">
 <td align="right" class="bibtexnumber">
-[<a name="chakarov25awsauth"><a href="chakarov25awsauth.html">1</a></a>]
+[<a name="torlak25authevaluation"><a href="torlak25authevaluation.html">1</a></a>]
+</td>
+<td class="bibtexitem">
+<b>Authorization Policy Evaluation</b>.
+ Emina Torlak, Darin McAdams, Neha Rungta, Michael&nbsp;W. Hicks,
+  Craig&nbsp;Ryan Disselkoen, Aaron&nbsp;Joseph Eline, John&nbsp;Holman Kastner, Kyle Headley,
+  Anwar Mamat, Richard&nbsp;Matthew McCutchen, Andrew&nbsp;Marshall Wells, Kesha&nbsp;Hanne
+  Hietala, Shaobo He, Mark&nbsp;Edward Stalzer, and Julian Lovelock.
+ Patent US12483595B2, United States Patent and Trademark Office,
+  November 2025.
+
+</td>
+</tr>
+
+
+<tr valign="top">
+<td align="right" class="bibtexnumber">
+[<a name="torlak25authanalysis"><a href="torlak25authanalysis.html">2</a></a>]
+</td>
+<td class="bibtexitem">
+<b>Authorization Policy Analysis</b>.
+ Emina Torlak, Kyle Headley, Michael&nbsp;W. Hicks, Neha Rungta, and
+  Andrew&nbsp;Marshall Wells.
+ Patent US12425455B2, United States Patent and Trademark Office,
+  September 2025.
+
+</td>
+</tr>
+
+
+<tr valign="top">
+<td align="right" class="bibtexnumber">
+[<a name="chakarov25awsauth"><a href="chakarov25awsauth.html">3</a></a>]
 </td>
 <td class="bibtexitem">
 <b>Formally Verified Cloud-Scale Authorization</b>.
@@ -79,6 +111,22 @@ on <a href = "https://dblp.org/pid/h/MichaelWHicks.html">DBLP</a>, and <a href =
  In <em>Proceedings of the International Conference on Software
   Engineering (ICSE)</em>, April 2025.
  <b>Distinguished Paper</b>.
+
+</td>
+</tr>
+
+
+<tr valign="top">
+<td align="right" class="bibtexnumber">
+[<a name="hicks25authvalidation"><a href="hicks25authvalidation.html">4</a></a>]
+</td>
+<td class="bibtexitem">
+<b>Authorization Policy Validation</b>.
+ Michael&nbsp;W. Hicks, John&nbsp;Holman Kastner, Emina Torlak, Richard&nbsp;Matthew
+  McCutchen, Darin McAdams, Neha Rungta, Aaron&nbsp;Joseph Eline, Joseph&nbsp;Wallace
+  Cutler, and Eleftherios Ioannidis.
+ Patent Application US20240179182A1, United States Patent and
+  Trademark Office, March 2025.
 
 </td>
 </tr>
@@ -361,7 +409,23 @@ on <a href = "https://dblp.org/pid/h/MichaelWHicks.html">DBLP</a>, and <a href =
 
 <tr valign="top">
 <td align="right" class="bibtexnumber">
-[<a name="zhang22configfuzz"><a href="zhang22configfuzz.html">7</a></a>]
+[<a name="hicks22srccodemodels"><a href="hicks22srccodemodels.html">7</a></a>]
+</td>
+<td class="bibtexitem">
+<b>Automated Generation of Source Code Models from Machine Code for Code
+  Analysis</b>.
+ Michael&nbsp;W. Hicks, B.&nbsp;S. Lavender, Anwar Mamat, and Ian&nbsp;Nicholas
+  Sweet.
+ Patent US11321218B1, United States Patent and Trademark Office, May
+  2022.
+
+</td>
+</tr>
+
+
+<tr valign="top">
+<td align="right" class="bibtexnumber">
+[<a name="zhang22configfuzz"><a href="zhang22configfuzz.html">8</a></a>]
 </td>
 <td class="bibtexitem">
 <b>Fuzzing Configurations of Program Options</b>.
