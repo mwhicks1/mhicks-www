@@ -1,4 +1,40 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Publications on</title><link>https://mhicks.me/papers/</link><description>Recent content in Publications on</description><generator>Hugo</generator><language>en</language><lastBuildDate>Thu, 26 Nov 2026 12:35:36 -0500</lastBuildDate><atom:link href="https://mhicks.me/papers/index.xml" rel="self" type="application/rss+xml"/><item><title>Publication</title><link>https://mhicks.me/papers/chakarov25awsauth.html</link><pubDate>Thu, 26 Nov 2026 12:35:36 -0500</pubDate><guid>https://mhicks.me/papers/chakarov25awsauth.html</guid><description>&lt;p>&lt;font size="+1">&lt;b>Formally Verified Cloud-Scale Authorization&lt;/b>.
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Publications on</title><link>https://mhicks.me/papers/</link><description>Recent content in Publications on</description><generator>Hugo</generator><language>en</language><lastBuildDate>Thu, 26 Nov 2026 13:00:32 -0500</lastBuildDate><atom:link href="https://mhicks.me/papers/index.xml" rel="self" type="application/rss+xml"/><item><title>Publication</title><link>https://mhicks.me/papers/alvim17strat.html</link><pubDate>Thu, 26 Nov 2026 13:00:32 -0500</pubDate><guid>https://mhicks.me/papers/alvim17strat.html</guid><description>&lt;p>&lt;font size="+1">&lt;b>Quantifying vulnerability of secret generation using hyper-distributions&lt;/b>.
+Mário S. Alvim, Piotr Mardziel, and Michael Hicks.
+In &lt;em>Proceedings of the Symposium on Principles of Security and
+Trust (POST)&lt;/em>, April 2017.
+Extended version of short paper that appeared at FCS 2016:
+&lt;a href="http://www.cs.umd.edu/~mwh/papers/stratquant.pdf">
+&lt;a href="http://www.cs.umd.edu/~mwh/papers/stratquant.pdf" target="_blank" rel="noopener">http://www.cs.umd.edu/~mwh/papers/stratquant.pdf&lt;/a>&lt;/a>.&lt;/font>&lt;p>
+Traditional approaches to Quantitative Information Flow (QIF)
+represent the adversary&amp;rsquo;s prior knowledge of possible secret values
+as a single probability distribution.
+This representation may miss important
+structure.
+For instance, representing prior knowledge about
+passwords of a system&amp;rsquo;s users in this way
+overlooks the fact that many users generate passwords using
+some &lt;em>strategy&lt;/em>. Knowledge of such strategies can
+help the adversary in guessing a secret, so ignoring them may
+underestimate the secret&amp;rsquo;s vulnerability.
+In this paper we explicitly model strategies as
+distributions on secrets, and generalize the representation of
+the adversary&amp;rsquo;s prior knowledge from a distribution on secrets
+to an &lt;em>environment&lt;/em>, which is a distribution on strategies
+(and, thus, a distribution on distributions on secrets,
+called a &lt;em>hyper-distribution&lt;/em>).
+By applying information-theoretic techniques to environments
+we derive several meaningful generalizations of the traditional
+approach to QIF.
+In particular, we disentangle the
+&lt;em>vulnerability of a secret&lt;/em> from the &lt;em>vulnerability of the strategies&lt;/em>
+that generate secrets, and thereby distinguish
+&lt;em>security by aggregation&lt;/em>&amp;mdash;which relies on the uncertainty over
+strategies&amp;mdash;from &lt;em>security by strategy&lt;/em>&amp;mdash;which relies on the
+intrinsic uncertainty within a strategy.
+We also demonstrate that, in a precise way, no further generalization
+of prior knowledge
+(e.g., by using distributions of even higher order)
+is needed to soundly quantify the vulnerability of the secret.&lt;/p></description></item><item><title>Publication</title><link>https://mhicks.me/papers/chakarov25awsauth.html</link><pubDate>Thu, 26 Nov 2026 13:00:32 -0500</pubDate><guid>https://mhicks.me/papers/chakarov25awsauth.html</guid><description>&lt;p>&lt;font size="+1">&lt;b>Formally Verified Cloud-Scale Authorization&lt;/b>.
 Aleks Chakarov, Jaco Geldenhuys, Matthew Heck, Michael Hicks, Sam
 Huang, Georges-Axel Jaloyan, Anjali Joshi, K. Rustan M. Leino, Mikael Mayer,
 Sean McLaughlin, Akhilesh Mritunjai, Clement Pit-Claudel, Sorawee
@@ -12,7 +48,145 @@ In &lt;em>Proceedings of the International Conference on Software
 Engineering (ICSE)&lt;/em>, April 2025.
 &lt;b>Distinguished Paper&lt;/b>.&lt;/font>&lt;p>
 All critical systems must evolve to meet the needs of a growing and diversifying user base. But supporting that evolution is challenging at increasing scale: Maintainers must find a way to ensure that each change does only what is intended, and will not inadvertently change behavior for existing users. This paper presents how we addressed this challenge for a cloud-scale authorization engine, invoked 1 billion times per second, by using formal verification. Over a period of four years, we built a new authorization engine, one that behaves functionally the same as its predecessor, using the verification-aware programming language Dafny. We can now confidently deploy enhancements and optimizations while maintaining the highest assurance of both correctness and backward compatibility. We deployed the new engine in 2024 without incident and customers immediately enjoyed a threefold performance improvement. The methodology we followed to build this new engine was not an off-the-shelf application of an existing verification tool, and this paper presents several key insights: 1) Rather than prove correct the existing engine, written in Java, we found it more effective to write a new engine in Dafny, a language built for verification from the ground up, and then compile the result to Java. 2) To ensure performance, debuggability, and to gain trust from stakeholders, we needed to generate readable, idiomatic Java code, essentially a transliteration of the source Dafny. 3) To ensure that the specification matches the system’s actual behavior, we performed extensive differential and shadow testing throughout the development process, ultimately comparing against 10&lt;sup>1&lt;/sup>5 production samples prior to deployment.&lt;p>
-Our approach demonstrates how formal verification can be effectively applied to evolve critical legacy software at scale.&lt;/p></description></item><item><title>Publication</title><link>https://mhicks.me/papers/mwh-cat.html</link><pubDate>Thu, 26 Nov 2026 12:35:36 -0500</pubDate><guid>https://mhicks.me/papers/mwh-cat.html</guid><description>&lt;html>
+Our approach demonstrates how formal verification can be effectively applied to evolve critical legacy software at scale.&lt;/p></description></item><item><title>Publication</title><link>https://mhicks.me/papers/coblenz21bronze.html</link><pubDate>Thu, 26 Nov 2026 13:00:32 -0500</pubDate><guid>https://mhicks.me/papers/coblenz21bronze.html</guid><description>&lt;p>&lt;font size="+1">&lt;b>Does the Bronze Garbage Collector Make Rust Easier to Use? A Controlled
+Experiment&lt;/b>.
+Michael Coblenz, Michelle Mazurek, and Michael Hicks.
+In &lt;em>Proceedings of the International Conference on Software
+Engineering (ICSE)&lt;/em>, May 2022.
+&lt;b>Distinguished Paper Award Nominee&lt;/b>.&lt;/font>&lt;p>
+Rust is a general-purpose programming language that is both type- and memory-safe. Rust does not use a garbage collector, but rather achieves these properties through a sophisticated, but complex, type system. Doing so makes Rust very efficient, but makes Rust relatively hard to learn and use. We designed Bronze, an optional, library-based garbage collector for Rust. To see whether Bronze could make Rust more usable, we conducted a randomized controlled trial with volunteers from a 633-person class, collecting data from 428 students in total. We found that for a task that required managing complex aliasing, Bronze users were more likely to complete the task in the time available, and those who did so required only about a third as much time (4 hours vs. 12 hours). We found no significant difference in total time, even though Bronze users re-did the task without Bronze afterward. Surveys indicated that ownership, borrowing, and lifetimes were primary causes of the challenges that users faced when using Rust.&lt;/p></description></item><item><title>Publication</title><link>https://mhicks.me/papers/cutler24cedar.html</link><pubDate>Thu, 26 Nov 2026 13:00:32 -0500</pubDate><guid>https://mhicks.me/papers/cutler24cedar.html</guid><description>&lt;p>&lt;font size="+1">&lt;b>Cedar: A New Language for Expressive, Fast, Safe, and Analyzable
+Authorization (Extended Version)&lt;/b>.
+Joseph W. Cutler, Craig Disselkoen, Aaron Eline, Shaobo He, Kyle
+Headley, Michael Hicks, Kesha Hietala, Eleftherios Ioannidis, John Kastner,
+Anwar Mamat, Darin McAdams, Matt McCutchen, Neha Rungta, Emina Torlak, and
+Andrew Wells.
+In &lt;em>Proceedings of the ACM Conference on Object-Oriented
+Programming Languages, Systems, and Applications (OOPSLA)&lt;/em>, April 2024.&lt;/font>&lt;p>
+Cedar is a new authorization policy language designed to be ergonomic, fast, safe, and analyzable. Rather than embed authorization logic in an application&amp;rsquo;s code, developers can write that logic as Cedar policies and delegate access decisions to Cedar&amp;rsquo;s evaluation engine. Cedar&amp;rsquo;s simple and intuitive syntax supports common authorization use-cases with readable policies, naturally leveraging concepts from role-based, attribute-based, and relation-based access control models. Cedar&amp;rsquo;s policy structure enables access requests to be decided quickly. Cedar&amp;rsquo;s policy validator leverages optional typing to help policy writers avoid mistakes, but not get in their way. Cedar&amp;rsquo;s design has been finely balanced to allow for a sound and complete logical encoding, which enables precise policy analysis, e.g., to ensure that when refactoring a set of policies, the authorized permissions do not change. We have modeled Cedar in the Lean programming language, and used Lean&amp;rsquo;s proof assistant to prove important properties of Cedar&amp;rsquo;s design. We have implemented Cedar in Rust, and released it open-source. Comparing Cedar to two open-source languages, OpenFGA and Rego, we find (subjectively) that Cedar has equally or more readable policies, but (objectively) performs far better.&lt;/p></description></item><item><title>Publication</title><link>https://mhicks.me/papers/darais19obliv.html</link><pubDate>Thu, 26 Nov 2026 13:00:32 -0500</pubDate><guid>https://mhicks.me/papers/darais19obliv.html</guid><description>&lt;p>&lt;font size="+1">&lt;b>A Language for Probabilistically Oblivious Computation&lt;/b>.
+David Darais, Ian Sweet, Chang Liu, and Michael Hicks.
+Technical Report abs/1711.09305, CoRR, July 2019.&lt;/font>&lt;p>
+An oblivious computation is one that is free of direct and indirect
+information leaks, e.g., due to observable differences in timing and
+memory access patterns. This paper presents
+λ&lt;sub>obliv&lt;/sub>, a core language whose type system enforces obliviousness.
+Prior work on type-enforced oblivious computation has focused on
+deterministic programs. λ&lt;sub>obliv&lt;/sub> is new in its consideration of
+programs that implement &lt;em>probabilistic&lt;/em> algorithms, such as
+those involved in cryptography. λ&lt;sub>obliv&lt;/sub> employs a substructural type
+system and a novel notion of &lt;em>probability region&lt;/em> to ensure that
+information is not leaked via the distribution of visible
+events. The use of regions was motivated by a source of unsoundness
+that we discovered in the type system of ObliVM, a language for implementing
+state of the art oblivious algorithms and data structures. We prove
+that λ&lt;sub>obliv&lt;/sub>&amp;rsquo;s type system enforces obliviousness and show that it is
+expressive enough to typecheck advanced tree-based oblivious RAMs.&lt;/p></description></item><item><title>Publication</title><link>https://mhicks.me/papers/darais20obliv.html</link><pubDate>Thu, 26 Nov 2026 13:00:32 -0500</pubDate><guid>https://mhicks.me/papers/darais20obliv.html</guid><description>&lt;p>&lt;font size="+1">&lt;b>A Language for Probabilistically Oblivious Computation&lt;/b>.
+David Darais, Ian Sweet, Chang Liu, and Michael Hicks.
+In &lt;em>Proceedings of the ACM Conference on Principles of
+Programming Languages (POPL)&lt;/em>, January 2020.&lt;/font>&lt;p>
+An oblivious computation is one that is free of direct and indirect
+information leaks, e.g., due to observable differences in timing and
+memory access patterns. This paper presents
+λ&lt;sub>obliv&lt;/sub>, a core language whose type system enforces obliviousness.
+Prior work on type-enforced oblivious computation has focused on
+deterministic programs. λ&lt;sub>obliv&lt;/sub> is new in its consideration of
+programs that implement &lt;em>probabilistic&lt;/em> algorithms, such as
+those involved in cryptography. λ&lt;sub>obliv&lt;/sub> employs a substructural type
+system and a novel notion of &lt;em>probability region&lt;/em> to ensure that
+information is not leaked via the distribution of visible
+events. The use of regions was motivated by a source of unsoundness
+that we discovered in the type system of ObliVM, a language for implementing
+state of the art oblivious algorithms and data structures. We prove
+that λ&lt;sub>obliv&lt;/sub>&amp;rsquo;s type system enforces obliviousness and show that it is
+expressive enough to typecheck advanced tree-based oblivious RAMs.&lt;/p></description></item><item><title>Publication</title><link>https://mhicks.me/papers/disselkoen24vgd.html</link><pubDate>Thu, 26 Nov 2026 13:00:32 -0500</pubDate><guid>https://mhicks.me/papers/disselkoen24vgd.html</guid><description>&lt;p>&lt;font size="+1">&lt;b>How We Built Cedar: A Verification-Guided Approach&lt;/b>.
+Craig Disselkoen, Aaron Eline, Shaobo He, Kyle Headley, Michael
+Hicks, Kesha Hietala, John Kastner, Anwar Mamat, Matt McCutchen, Neha Rungta,
+Bhakti Shah, Emina Torlak, and Andrew Wells.
+In &lt;em>Proceedings of the European Software Engineering Conference
+and the ACM SIGSOFT Symposium on the Foundations of Software Engineering
+(ESEC/FSE)&lt;/em>, July 2024.
+Industry papers track.&lt;/font>&lt;p>
+This paper presents &lt;em>verification-guided development&lt;/em> (VGD), a software development process that we used to develop Cedar, a new policy language for expressive, fast, safe, and analyzable authorization. Developing a system with VGD involves two activities: (1) writing a readable, executable model of the system and proving mechanically-verified properties about it; and (2) writing production code for the system, using extensive &lt;em>differential random testing&lt;/em> (DRT) to check that the production code&amp;rsquo;s behavior matches that of the model, and &lt;em>property-based testing&lt;/em> (PBT) to check properties of unmodeled components of the production code. Using VGD for Cedar has been beneficial: we are able to build fast, idiomatic production code and find and fix bugs during the development phase: when carrying out proofs we found and fixed four soundness bugs in Cedar&amp;rsquo;s policy validator, and when carrying out DRT and PBT we found and fixed 21 bugs in the Cedar parser, evaluator, authorizer, and validator.&lt;p>[ &lt;a href="https://www.amazon.science/publications/how-we-built-cedar-a-verification-guided-approach">https&lt;/a> ]
+&lt;a name="disselkoen24vgd">&lt;/a>&lt;pre>
+@inproceedings{disselkoen24vgd,
+title = {How We Built Cedar: A Verification-Guided Approach},
+author = {Craig Disselkoen and Aaron Eline and Shaobo He and Kyle Headley and Michael Hicks and Kesha Hietala and John Kastner and Anwar Mamat and Matt McCutchen and Neha Rungta and Bhakti Shah and Emina Torlak and Andrew Wells},
+booktitle = {Proceedings of the European Software Engineering Conference and the ACM SIGSOFT Symposium on the Foundations of Software Engineering (ESEC/FSE)},
+note = {Industry papers track},
+year = 2024,
+month = jul
+}
+&lt;/pre>&lt;/p></description></item><item><title>Publication</title><link>https://mhicks.me/papers/hietala21qproof.html</link><pubDate>Thu, 26 Nov 2026 13:00:32 -0500</pubDate><guid>https://mhicks.me/papers/hietala21qproof.html</guid><description>&lt;p>&lt;font size="+1">&lt;b>Proving Quantum Programs Correct&lt;/b>.
+Kesha Hietala, Robert Rand, Shih-Han Hung, Liyi Li, and Michael
+Hicks.
+In &lt;em>Proceedings of the Conference on Interative Theorem Proving
+(ITP)&lt;/em>, June 2021.&lt;/font>&lt;p>
+As quantum computing steadily progresses from theory to practice, programmers are faced with a common problem: How can they be sure that their code does what they intend it to do? This paper presents encouraging results in the application of mechanized proof to the domain of quantum programming in the context of the SQIR development. It verifies the correctness of a range of a quantum algorithms including Simon&amp;rsquo;s algorithm, Grover&amp;rsquo;s algorithm and quantum phase estimation, a key component of Shor&amp;rsquo;s algorithm. In doing so, it aims to highlight both the successes and challenges of formal verification in the quantum context and motivate the theorem proving community to target quantum computing as an application domain.&lt;/p></description></item><item><title>Publication</title><link>https://mhicks.me/papers/klees2018fuzzeval.html</link><pubDate>Thu, 26 Nov 2026 13:00:32 -0500</pubDate><guid>https://mhicks.me/papers/klees2018fuzzeval.html</guid><description>&lt;p>&lt;font size="+1">&lt;b>Evaluating Fuzz Testing&lt;/b>.
+George T. Klees, Andrew Ruef, Benjamin Cooper, Shiyi Wei, and Michael
+Hicks.
+In &lt;em>Proceedings of the ACM Conference on Computer and
+Communications Security (CCS)&lt;/em>, October 2018.
+Winner of the 7th NSA &lt;b>Best Scientific Cybersecurity Paper&lt;/b>
+competition.&lt;/font>&lt;p> Fuzz testing has enjoyed great success at discovering
+security critical bugs in real software. Recently,
+researchers have devoted significant effort to
+devising new fuzzing techniques, strategies, and
+algorithms. Such new ideas are primarily evaluated
+experimentally so an important question is: What
+experimental setup is needed to produce trustworthy
+results? We surveyed the recent research literature
+and assessed the experimental evaluations carried
+out by 32 fuzzing papers. We found problems in every
+evaluation we considered. We then performed our own
+extensive experimental evaluation using an existing
+fuzzer. Our results showed that the general problems
+we found in existing experimental evaluations can
+indeed translate to actual wrong or misleading
+assessments. We conclude with some guidelines that
+we hope will help improve experimental evaluations
+of fuzz testing algorithms, making reported results
+more robust.&lt;p>[ &lt;a href="https://arxiv.org/abs/1808.09700">https&lt;/a> ]
+&lt;a name="klees2018fuzzeval">&lt;/a>&lt;pre>
+@inproceedings{klees2018fuzzeval,
+author = {George T. Klees and Andrew Ruef and Benjamin Cooper and Shiyi Wei and Michael Hicks},
+title = {Evaluating Fuzz Testing},
+booktitle = {Proceedings of the {ACM} Conference on Computer and Communications Security (CCS)},
+year = {2018},
+month = oct,
+note = {Winner of the 7th NSA \textbf{Best Scientific Cybersecurity Paper} competition}
+}
+&lt;/pre>&lt;/p></description></item><item><title>Publication</title><link>https://mhicks.me/papers/li22checkedc.html</link><pubDate>Thu, 26 Nov 2026 13:00:32 -0500</pubDate><guid>https://mhicks.me/papers/li22checkedc.html</guid><description>&lt;p>&lt;font size="+1">&lt;b>A Formal Model of Checked C&lt;/b>.
+Liyi Li, Yiyun Liu, Deena L. Postol, Leonidas Lampropoulos, David Van
+Horn, and Michael Hicks.
+In &lt;em>Proceedings of the Computer Security Foundations Symposium
+(CSF)&lt;/em>, August 2022.&lt;/font>&lt;p>
+In this work, we present a formal model of Checked C, a dialect of C that aims to enforce spatial memory safety. Our model pays particular attention to the semantics of dynamically sized, potentially null-terminated arrays. We formalize this model in Coq, and prove that any spatial memory safety errors can be blamed on portions of the program labeled unchecked; this is a Checked C feature that supports incremental porting and backward compatibility. Our model develops an operational semantics that uses fat pointers to guarantee spatial safety. However, we formalize a compilation scheme that can yield thin pointers, with bounds information managed using inserted code. We show that the generated code faithfully simulates the original. Finally, we build an executable version of our model in PLT Redex, and use a custom random generator for well-typed and almost-well-typed terms to find inconsistencies between our model and the Clang Checked C implementation. We find this a useful way to co-develop a language (Checked C is still in development) and a core model of it.&lt;/p></description></item><item><title>Publication</title><link>https://mhicks.me/papers/machiry3c2022.html</link><pubDate>Thu, 26 Nov 2026 13:00:32 -0500</pubDate><guid>https://mhicks.me/papers/machiry3c2022.html</guid><description>&lt;p>&lt;font size="+1">&lt;b>C to Checked C by 3C&lt;/b>.
+Aravind Machiry, John Kastner, Matt McCutchen, Aaron Eline, Kyle
+Headley, and Michael Hicks.
+In &lt;em>Proceedings of the ACM Conference on Object-Oriented
+Programming Languages, Systems, and Applications (OOPSLA)&lt;/em>, December 2022.
+&lt;b>Distinguished Paper&lt;/b>.&lt;/font>&lt;p>
+Owing to the continued use of C (and C++), spatial safety violations
+(e.g., buffer overflows) still constitute one of today&amp;rsquo;s most
+dangerous and prevalent security vulnerabilities. To combat these
+violations, &lt;em>Checked C&lt;/em> extends C with bounds-enforced
+&lt;em>checked pointer&lt;/em> types. Checked C is essentially a
+&lt;em>gradually typed&lt;/em> spatially safe C&amp;mdash;checked pointers are
+backwards-binary compatible with legacy pointers, and the language
+allows them to be added piecemeal, rather than necessarily all at
+once, so that safety retrofitting can be incremental.&lt;p>
+This paper presents a semi-automated process for porting a legacy C
+program to Checked C . The process centers on 3C, a static
+analysis-based annotation tool. 3C employs two novel static
+analysis algorithms&amp;mdash;typ3c and boun3c&amp;mdash;to annotate legacy
+pointers as checked pointers, and to infer array bounds annotations
+for pointers that need them. 3C performs a &lt;em>root cause
+analysis&lt;/em> to direct a human developer to code that should be
+refactored; once done, 3C can be re-run to infer further
+annotations (and updated root causes).
+Experiments on 11 programs totaling 319KLoC show 3C
+to be effective at inferring checked pointer types, and experience
+with previously and newly ported code finds 3C works well when
+combined with human-driven refactoring.&lt;/p></description></item><item><title>Publication</title><link>https://mhicks.me/papers/mwh-cat.html</link><pubDate>Thu, 26 Nov 2026 13:00:32 -0500</pubDate><guid>https://mhicks.me/papers/mwh-cat.html</guid><description>&lt;html>
 &lt;head>
 &lt;meta http-equiv="content-type" content="text/html; charset=ISO-8859-1">
  &lt;link href="../style.css" rel="stylesheet" type="text/css">
@@ -30,7 +204,127 @@ information sharing while still ensuring integrity and confidentiality
 of data. I have looked at programming language-based techniques --
 new analyses and programming languages -- for ensuring these
 properties.
-&lt;/p></description></item><item><title>Publication</title><link>https://mhicks.me/papers/mwh.html</link><pubDate>Thu, 26 Nov 2026 12:35:36 -0500</pubDate><guid>https://mhicks.me/papers/mwh.html</guid><description>&lt;html>
+&lt;/p></description></item><item><title>Publication</title><link>https://mhicks.me/papers/ng26pbt.html</link><pubDate>Thu, 26 Nov 2026 13:00:32 -0500</pubDate><guid>https://mhicks.me/papers/ng26pbt.html</guid><description>&lt;p>&lt;font size="+1">&lt;b>Underpinning Property-Based Testing&lt;/b>.
+Ernest Ng, Segev Elazar Mittelman, Joshua M. Cohen, Katherine Hough,
+Michael Hicks, and Harrison Goldstein.
+Technical Report abs/2611.21058, CoRR, November 2026.&lt;/font>&lt;p>
+As the property-based testing community strives to automate challenging parts of the process away from users &amp;mdash; in particular, the construction of generators &amp;mdash; it is critical that we can clearly state what it means for that automation to be correct. We present a new framework for PBT, implemented in the Lean theorem prover, that provides a more solid foundation to build on. Our generators are interpretable: interpreted one way, they can be run efficiently as programs that sample randomness; and interpreted another way, they enable a wide range of correctness proofs, including proofs about distributions that other foundational PBT models do not support. We evaluate our framework extensively, with both small and large benchmarks and case studies, arguing that the extra power brought by distributional proofs is practically important for the next generation of generator automation.&lt;/p></description></item><item><title>Publication</title><link>https://mhicks.me/papers/peng2022shors.html</link><pubDate>Thu, 26 Nov 2026 13:00:32 -0500</pubDate><guid>https://mhicks.me/papers/peng2022shors.html</guid><description>&lt;p>&lt;font size="+1">&lt;b>A Formally Certified End-to-End Implementation of Shor&amp;rsquo;s Factorization
+Algorithm&lt;/b>.
+Yuxiang Peng, Kesha Hietala, Runzhou Tao, Liyi Li, Robert Rand,
+Michael Hicks, and Xiaodi Wu.
+&lt;em>Proceedings of the National Academy of Sciences&lt;/em>, 120(21), May
+2023.
+Preprint at &lt;a href="https://arxiv.org/abs/2204.07112">
+&lt;a href="https://arxiv.org/abs/2204.07112" target="_blank" rel="noopener">https://arxiv.org/abs/2204.07112&lt;/a>&lt;/a>.&lt;/font>&lt;p>
+Quantum computing technology may soon deliver revolutionary improvements in algorithmic performance, but it is useful only if computed answers are correct. While hardware-level decoherence errors have garnered significant attention, a less recognized obstacle to correctness is that of human programming errors&amp;mdash;“bugs.” Techniques familiar to most programmers from the classical domain for avoiding, discovering, and diagnosing bugs do not easily transfer, at scale, to the quantum domain because of its unique characteristics. To address this problem, we have been working to adapt formal methods to quantum programming. With such methods, a programmer writes a mathematical specification alongside the program and semiautomatically proves the program correct with respect to it. The proof&amp;rsquo;s validity is automatically confirmed certified by a “proof assistant.” Formal methods have successfully yielded high-assurance classical software artifacts, and the underlying technology has produced certified proofs of major mathematical theorems. As a demonstration of the feasibility of applying formal methods to quantum programming, we present a formally certified end-to-end implementation of Shor&amp;rsquo;s prime factorization algorithm, developed as part of a framework for applying the certified approach to general applications. By leveraging our framework, one can significantly reduce the effects of human errors and obtain a high-assurance implementation of large-scale quantum applications in a principled way.&lt;/p></description></item><item><title>Publication</title><link>https://mhicks.me/papers/pierce20carbon.html</link><pubDate>Thu, 26 Nov 2026 13:00:32 -0500</pubDate><guid>https://mhicks.me/papers/pierce20carbon.html</guid><description>&lt;p>&lt;font size="+1">&lt;b>Conferences in an Era of Expensive Carbon&lt;/b>.
+Benjamin Pierce, Michael Hicks, Crista Lopes, and Jens Palsberg.
+&lt;em>Communications of the ACM&lt;/em>, March 2020.
+Preprint at &lt;a href="https://www.cs.umd.edu/~mwh/papers/co2acm.pdf">
+&lt;a href="https://www.cs.umd.edu/~mwh/papers/co2acm.pdf" target="_blank" rel="noopener">https://www.cs.umd.edu/~mwh/papers/co2acm.pdf&lt;/a>&lt;/a>.&lt;/font>&lt;p>Air travel is a significant source of greenhouse gas emissions when tallied per traveler. This means that for many scientists, travel to conferences may be a substantial or even dominant part of their individual contribution to climate change. What should ACM do, in recognition of this situation? Two years ago, SIGPLAN convened an ad hoc Climate Committee to research this question; we are its members. After investigating many options and intensive and wide-ranging discussions, we are putting forward two concrete proposals. First, all ACM conferences should publicly account for the greenhouse gases emitted as a result of putting them on. Second, ACM should put a price on carbon in conference budgets, to create pressure on organizers to reduce their footprints.&lt;p>[ &lt;a href="https://cacm.acm.org/magazines/2020/3/243024-conferences-in-an-era-of-expensive-carbon/abstract">https&lt;/a> ]
+&lt;a name="pierce20carbon">&lt;/a>&lt;pre>
+@article{pierce20carbon,
+author = {Benjamin Pierce and Michael Hicks and Crista Lopes and Jens Palsberg},
+title = {Conferences in an Era of Expensive Carbon},
+journal = {Communications of the {ACM}},
+month = mar,
+year = 2020,
+note = {Preprint at \url{https://www.cs.umd.edu/~mwh/papers/co2acm.pdf}}
+}
+&lt;/pre>&lt;/p></description></item><item><title>Publication</title><link>https://mhicks.me/papers/ran19sqire.html</link><pubDate>Thu, 26 Nov 2026 13:00:32 -0500</pubDate><guid>https://mhicks.me/papers/ran19sqire.html</guid><description>&lt;p>&lt;font size="+1">&lt;b>Verified Optimization in a Quantum Intermediate Representation&lt;/b>.
+Kesha Hietala, Robert Rand, Shih-Han Hung, Xiaodi Wu, and Michael
+Hicks, June 2019.
+Extended abstract appeared at QPL 2019.&lt;/font>&lt;p>
+We present sqire, a low-level language for quantum computing and verification. sqire uses a global register of quantum bits, allowing easy compilation to and from existing `quantum assembly&amp;rsquo; languages and simplifying the verification process. We demonstrate the power of sqire as an intermediate representation of quantum programs by verifying a number of useful optimizations, and we demonstrate sqire&amp;rsquo;s use as a tool for general verification by proving several quantum programs correct.&lt;/p></description></item><item><title>Publication</title><link>https://mhicks.me/papers/rastogi16wysstar.html</link><pubDate>Thu, 26 Nov 2026 13:00:32 -0500</pubDate><guid>https://mhicks.me/papers/rastogi16wysstar.html</guid><description>&lt;p>&lt;font size="+1">&lt;b>Wys&lt;sup>&lt;em>&lt;/sup>: A Verified Language Extension for Secure Multi-Party
+Computations&lt;/b>.
+Aseem Rastogi, Nikhil Swamy, and Michael Hicks.
+Technical Report abs/1711.06467, CoRR, November 2017.&lt;/font>&lt;p>
+Secure multi-party computation (MPC) enables a set of mutually
+distrusting parties to cooperatively compute, using a cryptographic
+protocol, a function over their private data.
+This paper presents Wys&lt;sup>&lt;/em>&lt;/sup>, a new domain-specific language (DSL)
+implementation for
+writing MPCs. Wys&lt;sup>&lt;em>&lt;/sup> is a
+&lt;em>Verified, Domain-Specific Integrated Language Extension&lt;/em>
+(VDSILE), a new kind of embedded DSL hosted in F&lt;sup>&lt;/em>&lt;/sup>, a
+full-featured, verification-oriented programming language.
+Wys&lt;sup>&lt;em>&lt;/sup> source programs are
+essentially F&lt;sup>&lt;/em>&lt;/sup> programs written against an MPC library, meaning
+that the programmers can use F&lt;sup>&lt;em>&lt;/sup>&amp;rsquo;s logic to verify the correctness
+and security properties of their programs. To reason about the
+distributed semantics of these programs, we formalize a deep
+embedding of Wys&lt;sup>&lt;/em>&lt;/sup>, also in F&lt;sup>&lt;em>&lt;/sup>. We mechanize the necessary
+metatheory to prove that the properties verified for the Wys&lt;sup>&lt;/em>&lt;/sup>
+source programs carry over to the distributed, multi-party
+semantics. Finally, we use F&lt;sup>&lt;em>&lt;/sup>&amp;rsquo;s extraction mechanism to
+extract an interpreter that we have proved matches this semantics,
+yielding a verified implementation. Indeed, Wys&lt;sup>&lt;/em>&lt;/sup> is the first
+DSL to enable formal verification of source MPC programs, and also the
+first MPC DSL to provide a verified implementation.
+With Wys&lt;sup>*&lt;/sup> we have implemented several MPC protocols, including
+private set intersection, joint median, and an MPC-based card dealing
+application, and have verified their security and correctness.&lt;/p></description></item><item><title>Publication</title><link>https://mhicks.me/papers/saur15strider.html</link><pubDate>Thu, 26 Nov 2026 13:00:32 -0500</pubDate><guid>https://mhicks.me/papers/saur15strider.html</guid><description>&lt;p>&lt;font size="+1">&lt;b>C-Strider: Type-Aware Heap Traversal for C&lt;/b>.
+Karla Saur, Michael Hicks, and Jeffrey S. Foster.
+&lt;em>Software, Practice, and Experience&lt;/em>, May 2015.&lt;/font>&lt;p>
+Researchers have proposed many tools and techniques that work by
+traversing the heap, including checkpointing systems, heap
+profilers, heap assertion checkers, and dynamic software updating
+systems. Yet building a heap traversal for C remains difficult, and
+to our knowledge extant services have used their own application-specific
+traversals. This paper presents C-strider, a framework for
+writing C heap traversals and transformations. Writing a basic C-strider
+service requires implementing only four callbacks; C-strider then
+generates a program-specific traversal that invokes the callbacks as
+each heap location is visited. Critically, C-strider is &lt;em>type aware&lt;/em>&amp;mdash;it
+tracks types as it walks the heap, so every callback is supplied
+with the exact type of the associated location. We used C-strider to
+implement heap serialization, dynamic software
+updating, heap checking, and profiling,
+and then applied the resulting traversals to several
+programs. We found C-strider requires little programmer
+effort, and the resulting services are efficient and effective.&lt;/p></description></item><item><title>Publication</title><link>https://mhicks.me/papers/trilla20probprog.html</link><pubDate>Thu, 26 Nov 2026 13:00:32 -0500</pubDate><guid>https://mhicks.me/papers/trilla20probprog.html</guid><description>&lt;p>&lt;font size="+1">&lt;b>Probabilistic Abstract Interpretation: Sound Inference and Application to
+Privacy&lt;/b>.
+Jose Manuel Calderón Trilla, Michael Hicks, Stephen Magill, Piotr
+Mardziel, and Ian Sweet.
+In Gilles Barthe, Joost-Pieter Katoen, and Alexandra Silva, editors,
+&lt;em>Foundations of Probabilistic Programming&lt;/em>, chapter 11, pages 361&amp;ndash;389.
+Cambridge University Press, November 2020.&lt;/font>&lt;p>
+Bayesian probability models uncertain knowledge and learning from observations. As a defining feature of optimal adversarial behaviour, Bayesian reasoning forms the basis of safety properties in contexts such as privacy and fairness. Probabilistic programming is a convenient implementation of Bayesian reasoning but the adversarial setting imposes obstacles to its use: approximate inference can underestimate adversary knowledge and exact inference is impractical in cases covering large state spaces.&lt;p>
+By abstracting distributions, the semantics of a probabilistic language, and inference, jointly termed &lt;em>probabilistic abstract interpretation&lt;/em>, we demonstrate adversary models both approximate and sound.&lt;p>
+We apply the techniques to build a privacy protecting monitor and describe how to trade off the precision and computational cost in its implementation all the while remaining sound with respect to privacy risk bounds.&lt;p>[ &lt;a href="https://www.cambridge.org/core/books/foundations-of-probabilistic-programming/819623B1B5B33836476618AC0621F0EE">https&lt;/a> ]
+&lt;a name="trilla20probprog">&lt;/a>&lt;pre>
+@incollection{trilla20probprog,
+title = {Probabilistic Abstract Interpretation: Sound Inference and Application to Privacy},
+booktitle = {Foundations of Probabilistic Programming},
+author = {Jose Manuel Calder'{o}n Trilla and Michael Hicks and Stephen Magill and Piotr Mardziel and Ian Sweet},
+editor = {Gilles Barthe and Joost-Pieter Katoen and Alexandra Silva},
+chapter = 11,
+pages = {361&amp;ndash;389},
+month = nov,
+year = 2020,
+publisher = {Cambridge University Press}
+}
+&lt;/pre>&lt;/p></description></item><item><title>Publication</title><link>https://mhicks.me/papers/votipka20bibifilogin.html</link><pubDate>Thu, 26 Nov 2026 13:00:32 -0500</pubDate><guid>https://mhicks.me/papers/votipka20bibifilogin.html</guid><description>&lt;p>&lt;font size="+1">&lt;b>Build It, Break It, Fix It Contests: Motivated Developers Still Make
+Security Mistakes&lt;/b>.
+Daniel Votipka, Kelsey R. Fulton, James Parker, Matthew Hou,
+Michelle L. Mazurek, and Michael Hicks.
+&lt;em>;login;&lt;/em>, 45(4), winter 2020.&lt;/font>&lt;p>
+Secure software development is a challenging task requiring consideration of many possible threats and mitigations. We reviewed code submitted by 94 teams in a secure-programming contest designed to mimic real-world constraints—correctness, performance, and security. We found that the competitors, many of whom were experienced programmers and had just completed a 24-week cybersecurity course sequence with specific instruction on secure coding and cryptography, still introduced several vulnerabilities (182 across all teams), mostly due to misunderstandings of security concepts. We explain our methodology, discuss trends in the types of vulnerabilities introduced, and offer suggestions for avoiding the kinds of problems we encountered.&lt;p>[ &lt;a href="https://www.usenix.org/publications/login/winter2020/votipka">https&lt;/a> ]
+&lt;a name="votipka20bibifilogin">&lt;/a>&lt;pre>
+@article{votipka20bibifilogin,
+title = {Build It, Break It, Fix It Contests: Motivated Developers Still Make Security Mistakes},
+journal = {;login;},
+month = {winter},
+year = 2020,
+volume = {45},
+number = {4},
+author = {Daniel Votipka and Kelsey R. Fulton and James Parker and Matthew Hou and Michelle L. Mazurek and Michael Hicks}
+}
+&lt;/pre>&lt;/p></description></item><item><title>Publication</title><link>https://mhicks.me/papers/zhang23fuzzoptions.html</link><pubDate>Thu, 26 Nov 2026 13:00:32 -0500</pubDate><guid>https://mhicks.me/papers/zhang23fuzzoptions.html</guid><description>&lt;p>&lt;font size="+1">&lt;b>Fuzzing Configurations of Program Options&lt;/b>.
+Zenong Zhang, George Klees, Eric Wang, Michael Hicks, and Shiyi Wei.
+&lt;em>ACM Transactions on Software Engineering and Methodology
+(TOSEM)&lt;/em>, 32(2), March 2023.
+A shorter version appeared at the 2022 Fuzzing Workshop.&lt;/font>&lt;p>
+While many real-world programs are shipped with configurations to enable/disable functionalities, fuzzers have mostly been applied to test single configurations of these programs. In this work, we first conduct an empirical study to understand how program configurations affect fuzzing performance. We find that limiting a campaign to a single configuration can result in failing to cover a significant amount of code. We also observe that different program configurations contribute differing amounts of code coverage, challenging the idea that each one can be efficiently fuzzed individually. Motivated by these two observations, we propose ConfigFuzz , which can fuzz configurations along with normal inputs. ConfigFuzz transforms the target program to encode its program options within part of the fuzzable input, so existing fuzzers&amp;rsquo; mutation operators can be reused to fuzz program configurations. We instantiate ConfigFuzz on six configurable, common fuzzing targets, and integrate their executions in FuzzBench. In our evaluation, ConfigFuzz outperforms two baseline fuzzers in four targets, while the results are mixed in the other targets due to program size and configuration space. We also analyze the options fuzzed by ConfigFuzz and how they affect the performance.&lt;/p></description></item><item><title>Publication</title><link>https://mhicks.me/papers/mwh.html</link><pubDate>Thu, 26 Nov 2026 12:35:36 -0500</pubDate><guid>https://mhicks.me/papers/mwh.html</guid><description>&lt;html>
 &lt;head>
 &lt;meta http-equiv="content-type" content="text/html; charset=ISO-8859-1">
  &lt;link href="../style.css" rel="stylesheet" type="text/css">
@@ -2005,11 +2299,7 @@ on &lt;a href = "https://dblp.org/pid/h/MichaelWHicks.html">DBLP&lt;/a>, and &lt
  Compilers, and Hardware Support for Transactional Computing (TRANSACT)&lt;/em>, June
  2006.
 &lt;p>&lt;a href="http://www.cs.purdue.edu/homes/jv/events/TRANSACT/transact-06.tgz">
-&lt;a href="http://www.cs.purdue.edu/homes/jv/events/TRANSACT/transact-06.tgz" target="_blank" rel="noopener">http://www.cs.purdue.edu/homes/jv/events/TRANSACT/transact-06.tgz&lt;/a>&lt;/a>.&lt;/p></description></item><item><title>Publication</title><link>https://mhicks.me/papers/ng26pbt.html</link><pubDate>Thu, 26 Nov 2026 12:35:36 -0500</pubDate><guid>https://mhicks.me/papers/ng26pbt.html</guid><description>&lt;p>&lt;font size="+1">&lt;b>Underpinning Property-Based Testing&lt;/b>.
-Ernest Ng, Segev Elazar Mittelman, Joshua M. Cohen, Katherine Hough,
-Michael Hicks, and Harrison Goldstein.
-Technical Report abs/2611.21058, CoRR, November 2026.&lt;/font>&lt;p>
-As the property-based testing community strives to automate challenging parts of the process away from users &amp;mdash; in particular, the construction of generators &amp;mdash; it is critical that we can clearly state what it means for that automation to be correct. We present a new framework for PBT, implemented in the Lean theorem prover, that provides a more solid foundation to build on. Our generators are interpretable: interpreted one way, they can be run efficiently as programs that sample randomness; and interpreted another way, they enable a wide range of correctness proofs, including proofs about distributions that other foundational PBT models do not support. We evaluate our framework extensively, with both small and large benchmarks and case studies, arguing that the extra power brought by distributional proofs is practically important for the next generation of generator automation.&lt;/p></description></item><item><title>Publication</title><link>https://mhicks.me/papers/rafieian27cgrizz.html</link><pubDate>Thu, 22 Oct 2026 09:12:36 -0400</pubDate><guid>https://mhicks.me/papers/rafieian27cgrizz.html</guid><description>&lt;p>&lt;font size="+1">&lt;b>Agentic Root Cause Reasoning and Localization of Unsoundness in Static
+&lt;a href="http://www.cs.purdue.edu/homes/jv/events/TRANSACT/transact-06.tgz" target="_blank" rel="noopener">http://www.cs.purdue.edu/homes/jv/events/TRANSACT/transact-06.tgz&lt;/a>&lt;/a>.&lt;/p></description></item><item><title>Publication</title><link>https://mhicks.me/papers/rafieian27cgrizz.html</link><pubDate>Thu, 22 Oct 2026 09:12:36 -0400</pubDate><guid>https://mhicks.me/papers/rafieian27cgrizz.html</guid><description>&lt;p>&lt;font size="+1">&lt;b>Agentic Root Cause Reasoning and Localization of Unsoundness in Static
 Call Graph Analysis&lt;/b>.
 Mohammad Rafieian, Michael Hicks, and Shiyi Wei.
 In &lt;em>Proceedings of the International Conference on Software
@@ -4521,26 +4811,7 @@ directly initialize the upgraded controller&amp;rsquo;s state as a function of
 its existing state, using a domain-specific language that is
 designed to be easy to use. Morpheus also offers a distributed protocol
 for safely deploying updates across multiple nodes. Experiments
-confirm that Morpheus provides correct behavior and good performance.&lt;/p></description></item><item><title>Publication</title><link>https://mhicks.me/papers/saur15strider.html</link><pubDate>Fri, 17 Oct 2025 07:37:49 -0400</pubDate><guid>https://mhicks.me/papers/saur15strider.html</guid><description>&lt;p>&lt;font size="+1">&lt;b>C-Strider: Type-Aware Heap Traversal for C&lt;/b>.
-Karla Saur, Michael Hicks, and Jeffrey S. Foster.
-&lt;em>Software, Practice, and Experience&lt;/em>, May 2015.&lt;/font>&lt;p>
-Researchers have proposed many tools and techniques that work by
-traversing the heap, including checkpointing systems, heap
-profilers, heap assertion checkers, and dynamic software updating
-systems. Yet building a heap traversal for C remains difficult, and
-to our knowledge extant services have used their own application-specific
-traversals. This paper presents C-strider, a framework for
-writing C heap traversals and transformations. Writing a basic C-strider
-service requires implementing only four callbacks; C-strider then
-generates a program-specific traversal that invokes the callbacks as
-each heap location is visited. Critically, C-strider is &lt;em>type aware&lt;/em>&amp;mdash;it
-tracks types as it walks the heap, so every callback is supplied
-with the exact type of the associated location. We used C-strider to
-implement heap serialization, dynamic software
-updating, heap checking, and profiling,
-and then applied the resulting traversals to several
-programs. We found C-strider requires little programmer
-effort, and the resulting services are efficient and effective.&lt;/p></description></item><item><title>Publication</title><link>https://mhicks.me/papers/saur16kvolve.html</link><pubDate>Fri, 17 Oct 2025 07:37:49 -0400</pubDate><guid>https://mhicks.me/papers/saur16kvolve.html</guid><description>&lt;p>&lt;font size="+1">&lt;b>Evolving NoSQL Databases Without Downtime&lt;/b>.
+confirm that Morpheus provides correct behavior and good performance.&lt;/p></description></item><item><title>Publication</title><link>https://mhicks.me/papers/saur16kvolve.html</link><pubDate>Fri, 17 Oct 2025 07:37:49 -0400</pubDate><guid>https://mhicks.me/papers/saur16kvolve.html</guid><description>&lt;p>&lt;font size="+1">&lt;b>Evolving NoSQL Databases Without Downtime&lt;/b>.
 Karla Saur, Tudor Dumitraş, and Michael Hicks.
 In &lt;em>Proceedings of the International Conference on Software
 Maintenance and Evolution (ICSME)&lt;/em>, October 2016.&lt;/font>&lt;p>
@@ -5152,43 +5423,7 @@ month = {September},
 year = 1998,
 pages = {67&amp;ndash;76}
 }
-&lt;/pre>&lt;/p></description></item><item><title>Publication</title><link>https://mhicks.me/papers/alvim17strat.html</link><pubDate>Sat, 11 Oct 2025 16:07:06 -0400</pubDate><guid>https://mhicks.me/papers/alvim17strat.html</guid><description>&lt;p>&lt;font size="+1">&lt;b>Quantifying vulnerability of secret generation using hyper-distributions&lt;/b>.
-Mário S. Alvim, Piotr Mardziel, and Michael Hicks.
-In &lt;em>Proceedings of the Symposium on Principles of Security and
-Trust (POST)&lt;/em>, April 2017.
-Extended version of short paper that appeared at FCS 2016:
-&lt;a href="http://www.cs.umd.edu/~mwh/papers/stratquant.pdf">
-&lt;a href="http://www.cs.umd.edu/~mwh/papers/stratquant.pdf" target="_blank" rel="noopener">http://www.cs.umd.edu/~mwh/papers/stratquant.pdf&lt;/a>&lt;/a>.&lt;/font>&lt;p>
-Traditional approaches to Quantitative Information Flow (QIF)
-represent the adversary&amp;rsquo;s prior knowledge of possible secret values
-as a single probability distribution.
-This representation may miss important
-structure.
-For instance, representing prior knowledge about
-passwords of a system&amp;rsquo;s users in this way
-overlooks the fact that many users generate passwords using
-some &lt;em>strategy&lt;/em>. Knowledge of such strategies can
-help the adversary in guessing a secret, so ignoring them may
-underestimate the secret&amp;rsquo;s vulnerability.
-In this paper we explicitly model strategies as
-distributions on secrets, and generalize the representation of
-the adversary&amp;rsquo;s prior knowledge from a distribution on secrets
-to an &lt;em>environment&lt;/em>, which is a distribution on strategies
-(and, thus, a distribution on distributions on secrets,
-called a &lt;em>hyper-distribution&lt;/em>).
-By applying information-theoretic techniques to environments
-we derive several meaningful generalizations of the traditional
-approach to QIF.
-In particular, we disentangle the
-&lt;em>vulnerability of a secret&lt;/em> from the &lt;em>vulnerability of the strategies&lt;/em>
-that generate secrets, and thereby distinguish
-&lt;em>security by aggregation&lt;/em>&amp;mdash;which relies on the uncertainty over
-strategies&amp;mdash;from &lt;em>security by strategy&lt;/em>&amp;mdash;which relies on the
-intrinsic uncertainty within a strategy.
-We also demonstrate that, in a precise way, no further generalization
-of prior knowledge
-(e.g., by using distributions of even higher order)
-is needed to soundly quantify the vulnerability of the secret.&lt;/p></description></item><item><title>Publication</title><link>https://mhicks.me/papers/an10rubydustTR.html</link><pubDate>Sat, 11 Oct 2025 16:07:06 -0400</pubDate><guid>https://mhicks.me/papers/an10rubydustTR.html</guid><description>&lt;p>&lt;font size="+1">&lt;b>Dynamic Inference of Static Types for Ruby&lt;/b>.
+&lt;/pre>&lt;/p></description></item><item><title>Publication</title><link>https://mhicks.me/papers/an10rubydustTR.html</link><pubDate>Sat, 11 Oct 2025 16:07:06 -0400</pubDate><guid>https://mhicks.me/papers/an10rubydustTR.html</guid><description>&lt;p>&lt;font size="+1">&lt;b>Dynamic Inference of Static Types for Ruby&lt;/b>.
 Jong hoon (David) An, Avik Chaudhuri, Jeffrey S. Foster, and Michael
 Hicks.
 Technical Report CS-TR-4965, University of Maryland Department of
@@ -5243,77 +5478,10 @@ Seminar 14492)&lt;/b>.
 Gilles Barthe, Michael Hicks, Florian Kerschbaum, and Dominique
 Unruh.
 &lt;em>Dagstuhl Reports&lt;/em>, 4(12):29&amp;ndash;47, 2015.&lt;/font>&lt;p>
-Increasingly, modern cryptography (crypto) has moved beyond the problem of secure communication to a broader consideration of securing computation. The past thirty years have seen a steady progression of both theoretical and practical advances in designing cryptographic protocols for problems such as secure multiparty computation, searching and computing on encrypted data, verifiable storage and computation, statistical data privacy, and more. More recently, the programming-languages (PL) community has begun to tackle the same set of problems, but from a different perspective, focusing on issues such as language design (e.g., new features or type systems), formal methods (e.g., model checking, deductive verification, static and dynamic analysis), compiler optimizations, and analyses of side-channel attacks and information leakage. This seminar helped to cross-fertilize ideas between the PL and crypto communities, exploiting the synergies for advancing the development of secure computing, broadly speaking, and fostering new research directions in and across both communities.&lt;/p></description></item><item><title>Publication</title><link>https://mhicks.me/papers/coblenz21bronze.html</link><pubDate>Sat, 11 Oct 2025 16:07:06 -0400</pubDate><guid>https://mhicks.me/papers/coblenz21bronze.html</guid><description>&lt;p>&lt;font size="+1">&lt;b>Does the Bronze Garbage Collector Make Rust Easier to Use? A Controlled
-Experiment&lt;/b>.
-Michael Coblenz, Michelle Mazurek, and Michael Hicks.
-In &lt;em>Proceedings of the International Conference on Software
-Engineering (ICSE)&lt;/em>, May 2022.
-&lt;b>Distinguished Paper Award Nominee&lt;/b>.&lt;/font>&lt;p>
-Rust is a general-purpose programming language that is both type- and memory-safe. Rust does not use a garbage collector, but rather achieves these properties through a sophisticated, but complex, type system. Doing so makes Rust very efficient, but makes Rust relatively hard to learn and use. We designed Bronze, an optional, library-based garbage collector for Rust. To see whether Bronze could make Rust more usable, we conducted a randomized controlled trial with volunteers from a 633-person class, collecting data from 428 students in total. We found that for a task that required managing complex aliasing, Bronze users were more likely to complete the task in the time available, and those who did so required only about a third as much time (4 hours vs. 12 hours). We found no significant difference in total time, even though Bronze users re-did the task without Bronze afterward. Surveys indicated that ownership, borrowing, and lifetimes were primary causes of the challenges that users faced when using Rust.&lt;/p></description></item><item><title>Publication</title><link>https://mhicks.me/papers/cutler24cedar.html</link><pubDate>Sat, 11 Oct 2025 16:07:06 -0400</pubDate><guid>https://mhicks.me/papers/cutler24cedar.html</guid><description>&lt;p>&lt;font size="+1">&lt;b>Cedar: A New Language for Expressive, Fast, Safe, and Analyzable
-Authorization (Extended Version)&lt;/b>.
-Joseph W. Cutler, Craig Disselkoen, Aaron Eline, Shaobo He, Kyle
-Headley, Michael Hicks, Kesha Hietala, Eleftherios Ioannidis, John Kastner,
-Anwar Mamat, Darin McAdams, Matt McCutchen, Neha Rungta, Emina Torlak, and
-Andrew Wells.
-In &lt;em>Proceedings of the ACM Conference on Object-Oriented
-Programming Languages, Systems, and Applications (OOPSLA)&lt;/em>, April 2024.&lt;/font>&lt;p>
-Cedar is a new authorization policy language designed to be ergonomic, fast, safe, and analyzable. Rather than embed authorization logic in an application&amp;rsquo;s code, developers can write that logic as Cedar policies and delegate access decisions to Cedar&amp;rsquo;s evaluation engine. Cedar&amp;rsquo;s simple and intuitive syntax supports common authorization use-cases with readable policies, naturally leveraging concepts from role-based, attribute-based, and relation-based access control models. Cedar&amp;rsquo;s policy structure enables access requests to be decided quickly. Cedar&amp;rsquo;s policy validator leverages optional typing to help policy writers avoid mistakes, but not get in their way. Cedar&amp;rsquo;s design has been finely balanced to allow for a sound and complete logical encoding, which enables precise policy analysis, e.g., to ensure that when refactoring a set of policies, the authorized permissions do not change. We have modeled Cedar in the Lean programming language, and used Lean&amp;rsquo;s proof assistant to prove important properties of Cedar&amp;rsquo;s design. We have implemented Cedar in Rust, and released it open-source. Comparing Cedar to two open-source languages, OpenFGA and Rego, we find (subjectively) that Cedar has equally or more readable policies, but (objectively) performs far better.&lt;/p></description></item><item><title>Publication</title><link>https://mhicks.me/papers/cutler24typesafety.html</link><pubDate>Sat, 11 Oct 2025 16:07:06 -0400</pubDate><guid>https://mhicks.me/papers/cutler24typesafety.html</guid><description>&lt;p>&lt;font size="+1">&lt;b>Improving the Stability of Type Safety Proofs in Dafny&lt;/b>.
+Increasingly, modern cryptography (crypto) has moved beyond the problem of secure communication to a broader consideration of securing computation. The past thirty years have seen a steady progression of both theoretical and practical advances in designing cryptographic protocols for problems such as secure multiparty computation, searching and computing on encrypted data, verifiable storage and computation, statistical data privacy, and more. More recently, the programming-languages (PL) community has begun to tackle the same set of problems, but from a different perspective, focusing on issues such as language design (e.g., new features or type systems), formal methods (e.g., model checking, deductive verification, static and dynamic analysis), compiler optimizations, and analyses of side-channel attacks and information leakage. This seminar helped to cross-fertilize ideas between the PL and crypto communities, exploiting the synergies for advancing the development of secure computing, broadly speaking, and fostering new research directions in and across both communities.&lt;/p></description></item><item><title>Publication</title><link>https://mhicks.me/papers/cutler24typesafety.html</link><pubDate>Sat, 11 Oct 2025 16:07:06 -0400</pubDate><guid>https://mhicks.me/papers/cutler24typesafety.html</guid><description>&lt;p>&lt;font size="+1">&lt;b>Improving the Stability of Type Safety Proofs in Dafny&lt;/b>.
 Joseph W. Cutler, Michael Hicks, and Emina Torlak, January 2024.
 Dafny Workshop talk.&lt;/font>&lt;p>
-In this extended abstract, we present a method for structuring type soundness proofs in Dafny to improve proof stability. As a case study, we apply the method to proving type soundness for a small expression language, and demonstrate empirically how it improves resource usage metrics known to correlate with stability. Our method can scale to realistic proofs, as demonstrated by its use in the type soundness proof of the Cedar language.&lt;/p></description></item><item><title>Publication</title><link>https://mhicks.me/papers/darais19obliv.html</link><pubDate>Sat, 11 Oct 2025 16:07:06 -0400</pubDate><guid>https://mhicks.me/papers/darais19obliv.html</guid><description>&lt;p>&lt;font size="+1">&lt;b>A Language for Probabilistically Oblivious Computation&lt;/b>.
-David Darais, Ian Sweet, Chang Liu, and Michael Hicks.
-Technical Report abs/1711.09305, CoRR, July 2019.&lt;/font>&lt;p>
-An oblivious computation is one that is free of direct and indirect
-information leaks, e.g., due to observable differences in timing and
-memory access patterns. This paper presents
-λ&lt;sub>obliv&lt;/sub>, a core language whose type system enforces obliviousness.
-Prior work on type-enforced oblivious computation has focused on
-deterministic programs. λ&lt;sub>obliv&lt;/sub> is new in its consideration of
-programs that implement &lt;em>probabilistic&lt;/em> algorithms, such as
-those involved in cryptography. λ&lt;sub>obliv&lt;/sub> employs a substructural type
-system and a novel notion of &lt;em>probability region&lt;/em> to ensure that
-information is not leaked via the distribution of visible
-events. The use of regions was motivated by a source of unsoundness
-that we discovered in the type system of ObliVM, a language for implementing
-state of the art oblivious algorithms and data structures. We prove
-that λ&lt;sub>obliv&lt;/sub>&amp;rsquo;s type system enforces obliviousness and show that it is
-expressive enough to typecheck advanced tree-based oblivious RAMs.&lt;/p></description></item><item><title>Publication</title><link>https://mhicks.me/papers/darais20obliv.html</link><pubDate>Sat, 11 Oct 2025 16:07:06 -0400</pubDate><guid>https://mhicks.me/papers/darais20obliv.html</guid><description>&lt;p>&lt;font size="+1">&lt;b>A Language for Probabilistically Oblivious Computation&lt;/b>.
-David Darais, Ian Sweet, Chang Liu, and Michael Hicks.
-In &lt;em>Proceedings of the ACM Conference on Principles of
-Programming Languages (POPL)&lt;/em>, January 2020.&lt;/font>&lt;p>
-An oblivious computation is one that is free of direct and indirect
-information leaks, e.g., due to observable differences in timing and
-memory access patterns. This paper presents
-λ&lt;sub>obliv&lt;/sub>, a core language whose type system enforces obliviousness.
-Prior work on type-enforced oblivious computation has focused on
-deterministic programs. λ&lt;sub>obliv&lt;/sub> is new in its consideration of
-programs that implement &lt;em>probabilistic&lt;/em> algorithms, such as
-those involved in cryptography. λ&lt;sub>obliv&lt;/sub> employs a substructural type
-system and a novel notion of &lt;em>probability region&lt;/em> to ensure that
-information is not leaked via the distribution of visible
-events. The use of regions was motivated by a source of unsoundness
-that we discovered in the type system of ObliVM, a language for implementing
-state of the art oblivious algorithms and data structures. We prove
-that λ&lt;sub>obliv&lt;/sub>&amp;rsquo;s type system enforces obliviousness and show that it is
-expressive enough to typecheck advanced tree-based oblivious RAMs.&lt;/p></description></item><item><title>Publication</title><link>https://mhicks.me/papers/disselkoen24vgd.html</link><pubDate>Sat, 11 Oct 2025 16:07:06 -0400</pubDate><guid>https://mhicks.me/papers/disselkoen24vgd.html</guid><description>&lt;p>&lt;font size="+1">&lt;b>How We Built Cedar: A Verification-Guided Approach&lt;/b>.
-Craig Disselkoen, Aaron Eline, Shaobo He, Kyle Headley, Michael
-Hicks, Kesha Hietala, John Kastner, Anwar Mamat, Matt McCutchen, Neha Rungta,
-Bhakti Shah, Emina Torlak, and Andrew Wells.
-In &lt;em>Proceedings of the European Software Engineering Conference
-and the ACM SIGSOFT Symposium on the Foundations of Software Engineering
-(ESEC/FSE)&lt;/em>, July 2024.
-Industry papers track.&lt;/font>&lt;p>
-This paper presents &lt;em>verification-guided development&lt;/em> (VGD), a software development process that we used to develop Cedar, a new policy language for expressive, fast, safe, and analyzable authorization. Developing a system with VGD involves two activities: (1) writing a readable, executable model of the system and proving mechanically-verified properties about it; and (2) writing production code for the system, using extensive &lt;em>differential random testing&lt;/em> (DRT) to check that the production code&amp;rsquo;s behavior matches that of the model, and &lt;em>property-based testing&lt;/em> (PBT) to check properties of unmodeled components of the production code. Using VGD for Cedar has been beneficial: we are able to build fast, idiomatic production code and find and fix bugs during the development phase: when carrying out proofs we found and fixed four soundness bugs in Cedar&amp;rsquo;s policy validator, and when carrying out DRT and PBT we found and fixed 21 bugs in the Cedar parser, evaluator, authorizer, and validator.&lt;p>[ &lt;a href="https://www.amazon.science/publications/how-we-built-cedar-a-verification-guided-approach">http&lt;/a> ]
-&lt;a name="disselkoen24vgd">&lt;/a>&lt;pre>
-@inproceedings{disselkoen24vgd,
-title = {How We Built Cedar: A Verification-Guided Approach},
-author = {Craig Disselkoen and Aaron Eline and Shaobo He and Kyle Headley and Michael Hicks and Kesha Hietala and John Kastner and Anwar Mamat and Matt McCutchen and Neha Rungta and Bhakti Shah and Emina Torlak and Andrew Wells},
-booktitle = {Proceedings of the European Software Engineering Conference and the ACM SIGSOFT Symposium on the Foundations of Software Engineering (ESEC/FSE)},
-note = {Industry papers track},
-year = 2024,
-month = jul
-}
-&lt;/pre>&lt;/p></description></item><item><title>Publication</title><link>https://mhicks.me/papers/GrossmanMJHWC02.html</link><pubDate>Sat, 11 Oct 2025 16:07:06 -0400</pubDate><guid>https://mhicks.me/papers/GrossmanMJHWC02.html</guid><description>&lt;p>&lt;font size="+1">&lt;b>Region-based Memory Management in Cyclone&lt;/b>.
+In this extended abstract, we present a method for structuring type soundness proofs in Dafny to improve proof stability. As a case study, we apply the method to proving type soundness for a small expression language, and demonstrate empirically how it improves resource usage metrics known to correlate with stability. Our method can scale to realistic proofs, as demonstrated by its use in the type soundness proof of the Cedar language.&lt;/p></description></item><item><title>Publication</title><link>https://mhicks.me/papers/GrossmanMJHWC02.html</link><pubDate>Sat, 11 Oct 2025 16:07:06 -0400</pubDate><guid>https://mhicks.me/papers/GrossmanMJHWC02.html</guid><description>&lt;p>&lt;font size="+1">&lt;b>Region-based Memory Management in Cyclone&lt;/b>.
 Dan Grossman, Greg Morrisett, Trevor Jim, Michael Hicks, Yanling
 Wang, and James Cheney.
 In &lt;em>Proceedings of the ACM Conference on Programming Language
@@ -5638,12 +5806,7 @@ dynamically-updateable web server, FlashEd. We discuss our experience
 building and maintaining FlashEd, and generalize to present observations
 about updateable software development. Performance experiments show that
 for FlashEd, the overhead due to updating is low: typically less than 1
-percent.&lt;/p></description></item><item><title>Publication</title><link>https://mhicks.me/papers/hietala21qproof.html</link><pubDate>Sat, 11 Oct 2025 16:07:06 -0400</pubDate><guid>https://mhicks.me/papers/hietala21qproof.html</guid><description>&lt;p>&lt;font size="+1">&lt;b>Proving Quantum Programs Correct&lt;/b>.
-Kesha Hietala, Robert Rand, Shih-Han Hung, Liyi Li, and Michael
-Hicks.
-In &lt;em>Proceedings of the Conference on Interative Theorem Proving
-(ITP)&lt;/em>, June 2021.&lt;/font>&lt;p>
-As quantum computing steadily progresses from theory to practice, programmers are faced with a common problem: How can they be sure that their code does what they intend it to do? This paper presents encouraging results in the application of mechanized proof to the domain of quantum programming in the context of the SQIR development. It verifies the correctness of a range of a quantum algorithms including Simon&amp;rsquo;s algorithm, Grover&amp;rsquo;s algorithm and quantum phase estimation, a key component of Shor&amp;rsquo;s algorithm. In doing so, it aims to highlight both the successes and challenges of formal verification in the quantum context and motivate the theorem proving community to target quantum computing as an application domain.&lt;/p></description></item><item><title>Publication</title><link>https://mhicks.me/papers/JimMGHCW02.html</link><pubDate>Sat, 11 Oct 2025 16:07:06 -0400</pubDate><guid>https://mhicks.me/papers/JimMGHCW02.html</guid><description>&lt;p>&lt;font size="+1">&lt;b>Cyclone: A Safe Dialect of C&lt;/b>.
+percent.&lt;/p></description></item><item><title>Publication</title><link>https://mhicks.me/papers/JimMGHCW02.html</link><pubDate>Sat, 11 Oct 2025 16:07:06 -0400</pubDate><guid>https://mhicks.me/papers/JimMGHCW02.html</guid><description>&lt;p>&lt;font size="+1">&lt;b>Cyclone: A Safe Dialect of C&lt;/b>.
 Trevor Jim, Greg Morrisett, Dan Grossman, Michael Hicks, James
 Cheney, and Yanling Wang.
 In &lt;em>Proceedings of the USENIX Annual Technical Conference&lt;/em>,
@@ -5702,54 +5865,6 @@ year = {2013},
 number = {CS-TR-5021},
 month = {February}
 }
-&lt;/pre>&lt;/p></description></item><item><title>Publication</title><link>https://mhicks.me/papers/klees2018fuzzeval.html</link><pubDate>Sat, 11 Oct 2025 16:07:06 -0400</pubDate><guid>https://mhicks.me/papers/klees2018fuzzeval.html</guid><description>&lt;p>&lt;font size="+1">&lt;b>Evaluating Fuzz Testing&lt;/b>.
-George T. Klees, Andrew Ruef, Benjamin Cooper, Shiyi Wei, and Michael
-Hicks.
-In &lt;em>Proceedings of the ACM Conference on Computer and
-Communications Security (CCS)&lt;/em>, October 2018.
-Winner of the 7th NSA &lt;b>Best Scientific Cybersecurity Paper&lt;/b>
-competition.&lt;/font>&lt;p> Fuzz testing has enjoyed great success at discovering
-security critical bugs in real software. Recently,
-researchers have devoted significant effort to
-devising new fuzzing techniques, strategies, and
-algorithms. Such new ideas are primarily evaluated
-experimentally so an important question is: What
-experimental setup is needed to produce trustworthy
-results? We surveyed the recent research literature
-and assessed the experimental evaluations carried
-out by 32 fuzzing papers. We found problems in every
-evaluation we considered. We then performed our own
-extensive experimental evaluation using an existing
-fuzzer. Our results showed that the general problems
-we found in existing experimental evaluations can
-indeed translate to actual wrong or misleading
-assessments. We conclude with some guidelines that
-we hope will help improve experimental evaluations
-of fuzz testing algorithms, making reported results
-more robust.&lt;p>[ &lt;a href="https://arxiv.org/abs/1808.09700">http&lt;/a> ]
-&lt;a name="klees2018fuzzeval">&lt;/a>&lt;pre>
-@inproceedings{klees2018fuzzeval,
-author = {George T. Klees and Andrew Ruef and Benjamin Cooper and Shiyi Wei and Michael Hicks},
-title = {Evaluating Fuzz Testing},
-booktitle = {Proceedings of the {ACM} Conference on Computer and Communications Security (CCS)},
-year = {2018},
-month = oct,
-note = {Winner of the 7th NSA \textbf{Best Scientific Cybersecurity Paper} competition}
-}
-&lt;/pre>&lt;/p></description></item><item><title>Publication</title><link>https://mhicks.me/papers/li2021verified.html</link><pubDate>Sat, 11 Oct 2025 16:07:06 -0400</pubDate><guid>https://mhicks.me/papers/li2021verified.html</guid><description>&lt;p>&lt;font size="+1">&lt;b>Verified Compilation of Quantum Oracles&lt;/b>.
-Liyi Li, Finnegan Voichick, Kesha Hietala, Yuxiang Peng, Xiaodi Wu,
-and Michael Hicks, December 2021.&lt;/font>&lt;p>
-Quantum algorithms often apply classical operations, such as arithmetic or predicate checks, over a quantum superposition of classical data; these so-called oracles are often the largest components of a quantum algorithm. To ease the construction of efficient, correct oracle functions, this paper presents VQO, a high-assurance framework implemented with the Coq proof assistant. The core of VQO is OQASM, the oracle quantum assembly language. OQASM operations move qubits among three different bases via the Quantum Fourier Transform and Hadamard operations, thus admitting important optimizations, but without inducing entanglement and the exponential blowup that comes with it. OQASM&amp;rsquo;s design enabled us to prove correct VQO&amp;rsquo;s compilers &amp;ndash; from a simple imperative language called OQIMP to OQASM, and from OQASM to SQIR, a general-purpose quantum assembly language &amp;ndash; and allowed us to efficiently test properties of OQASM programs using the QuickChick property-based testing framework. We have used VQO to implement oracles used in Shor&amp;rsquo;s and Grover&amp;rsquo;s algorithms, as well as several common arithmetic operators. VQO&amp;rsquo;s oracles have performance comparable to those produced by Quipper, a state-of-the-art but unverified quantum programming platform.
-&lt;p>[ &lt;a href="http://arxiv.org/abs/2112.06700">arXiv&lt;/a> ]
-&lt;a name="li2021verified">&lt;/a>&lt;pre>
-@misc{li2021verified,
-title = {Verified Compilation of Quantum Oracles},
-author = {Liyi Li and Finnegan Voichick and Kesha Hietala and Yuxiang Peng and Xiaodi Wu and Michael Hicks},
-year = {2021},
-eprint = {2112.06700},
-archiveprefix = {arXiv},
-month = dec
-}
 &lt;/pre>&lt;/p></description></item><item><title>Publication</title><link>https://mhicks.me/papers/li2022verified.html</link><pubDate>Sat, 11 Oct 2025 16:07:06 -0400</pubDate><guid>https://mhicks.me/papers/li2022verified.html</guid><description>&lt;p>&lt;font size="+1">&lt;b>Verified Compilation of Quantum Oracles&lt;/b>.
 Liyi Li, Finnegan Voichick, Kesha Hietala, Yuxiang Peng, Xiaodi Wu,
 and Michael Hicks.
@@ -5786,39 +5901,7 @@ eprint = {2112.06700},
 archiveprefix = {arXiv},
 month = dec
 }
-&lt;/pre>&lt;/p></description></item><item><title>Publication</title><link>https://mhicks.me/papers/li22checkedc.html</link><pubDate>Sat, 11 Oct 2025 16:07:06 -0400</pubDate><guid>https://mhicks.me/papers/li22checkedc.html</guid><description>&lt;p>&lt;font size="+1">&lt;b>A Formal Model of Checked C&lt;/b>.
-Liyi Li, Yiyun Liu, Deena L. Postol, Leonidas Lampropoulos, David Van
-Horn, and Michael Hicks.
-In &lt;em>Proceedings of the Computer Security Foundations Symposium
-(CSF)&lt;/em>, August 2022.&lt;/font>&lt;p>
-In this work, we present a formal model of Checked C, a dialect of C that aims to enforce spatial memory safety. Our model pays particular attention to the semantics of dynamically sized, potentially null-terminated arrays. We formalize this model in Coq, and prove that any spatial memory safety errors can be blamed on portions of the program labeled unchecked; this is a Checked C feature that supports incremental porting and backward compatibility. Our model develops an operational semantics that uses fat pointers to guarantee spatial safety. However, we formalize a compilation scheme that can yield thin pointers, with bounds information managed using inserted code. We show that the generated code faithfully simulates the original. Finally, we build an executable version of our model in PLT Redex, and use a custom random generator for well-typed and almost-well-typed terms to find inconsistencies between our model and the Clang Checked C implementation. We find this a useful way to co-develop a language (Checked C is still in development) and a core model of it.&lt;/p></description></item><item><title>Publication</title><link>https://mhicks.me/papers/machiry3c2022.html</link><pubDate>Sat, 11 Oct 2025 16:07:06 -0400</pubDate><guid>https://mhicks.me/papers/machiry3c2022.html</guid><description>&lt;p>&lt;font size="+1">&lt;b>C to Checked C by 3C&lt;/b>.
-Aravind Machiry, John Kastner, Matt McCutchen, Aaron Eline, Kyle
-Headley, and Michael Hicks.
-In &lt;em>Proceedings of the ACM Conference on Object-Oriented
-Programming Languages, Systems, and Applications (OOPSLA)&lt;/em>, December 2022.
-&lt;b>Distinguished Paper&lt;/b>.&lt;/font>&lt;p>
-Owing to the continued use of C (and C++), spatial safety violations
-(e.g., buffer overflows) still constitute one of today&amp;rsquo;s most
-dangerous and prevalent security vulnerabilities. To combat these
-violations, &lt;em>Checked C&lt;/em> extends C with bounds-enforced
-&lt;em>checked pointer&lt;/em> types. Checked C is essentially a
-&lt;em>gradually typed&lt;/em> spatially safe C&amp;mdash;checked pointers are
-backwards-binary compatible with legacy pointers, and the language
-allows them to be added piecemeal, rather than necessarily all at
-once, so that safety retrofitting can be incremental.&lt;p>
-This paper presents a semi-automated process for porting a legacy C
-program to Checked C . The process centers on 3C, a static
-analysis-based annotation tool. 3C employs two novel static
-analysis algorithms&amp;mdash;typ3c and boun3c&amp;mdash;to annotate legacy
-pointers as checked pointers, and to infer array bounds annotations
-for pointers that need them. 3C performs a &lt;em>root cause
-analysis&lt;/em> to direct a human developer to code that should be
-refactored; once done, 3C can be re-run to infer further
-annotations (and updated root causes).
-Experiments on 11 programs totaling 319KLoC show 3C
-to be effective at inferring checked pointer types, and experience
-with previously and newly ported code finds 3C works well when
-combined with human-driven refactoring.&lt;/p></description></item><item><title>Publication</title><link>https://mhicks.me/papers/MooreHN01.html</link><pubDate>Sat, 11 Oct 2025 16:07:06 -0400</pubDate><guid>https://mhicks.me/papers/MooreHN01.html</guid><description>&lt;p>&lt;font size="+1">&lt;b>Practical Programmable Packets&lt;/b>.
+&lt;/pre>&lt;/p></description></item><item><title>Publication</title><link>https://mhicks.me/papers/MooreHN01.html</link><pubDate>Sat, 11 Oct 2025 16:07:06 -0400</pubDate><guid>https://mhicks.me/papers/MooreHN01.html</guid><description>&lt;p>&lt;font size="+1">&lt;b>Practical Programmable Packets&lt;/b>.
 Jonathan T. Moore, Michael Hicks, and Scott Nettles.
 In &lt;em>Proceedings of the Twentieth IEEE Computer and
 Communication Society INFOCOM Conference&lt;/em>, pages 41&amp;ndash;50. IEEE, April
@@ -5881,68 +5964,14 @@ involves 40 data tables and sophisticated policies. Compared to
 manually checking security policies, LWeb imposes a modest runtime
 overhead of between 2% to 21%. It reduces
 the trusted code base from the whole application to just 1% of the
-application code, and 21% of the code overall (when counting LWeb too).&lt;/p></description></item><item><title>Publication</title><link>https://mhicks.me/papers/peng2022shors.html</link><pubDate>Sat, 11 Oct 2025 16:07:06 -0400</pubDate><guid>https://mhicks.me/papers/peng2022shors.html</guid><description>&lt;p>&lt;font size="+1">&lt;b>A Formally Certified End-to-End Implementation of Shor&amp;rsquo;s Factorization
-Algorithm&lt;/b>.
-Yuxiang Peng, Kesha Hietala, Runzhou Tao, Liyi Li, Robert Rand,
-Michael Hicks, and Xiaodi Wu.
-&lt;em>Proceedings of the National Academy of Sciences&lt;/em>, 120(21), May
-2023.
-Preprint at &lt;a href="https://arxiv.org/abs/2204.07112">
-&lt;a href="https://arxiv.org/abs/2204.07112" target="_blank" rel="noopener">https://arxiv.org/abs/2204.07112&lt;/a>&lt;/a>.&lt;/font>&lt;p>
-Quantum computing technology may soon deliver revolutionary improvements in algorithmic performance, but it is useful only if computed answers are correct. While hardware-level decoherence errors have garnered significant attention, a less recognized obstacle to correctness is that of human programming errors&amp;mdash;“bugs.” Techniques familiar to most programmers from the classical domain for avoiding, discovering, and diagnosing bugs do not easily transfer, at scale, to the quantum domain because of its unique characteristics. To address this problem, we have been working to adapt formal methods to quantum programming. With such methods, a programmer writes a mathematical specification alongside the program and semiautomatically proves the program correct with respect to it. The proof&amp;rsquo;s validity is automatically confirmed certified by a “proof assistant.” Formal methods have successfully yielded high-assurance classical software artifacts, and the underlying technology has produced certified proofs of major mathematical theorems. As a demonstration of the feasibility of applying formal methods to quantum programming, we present a formally certified end-to-end implementation of Shor&amp;rsquo;s prime factorization algorithm, developed as part of a framework for applying the certified approach to general applications. By leveraging our framework, one can significantly reduce the effects of human errors and obtain a high-assurance implementation of large-scale quantum applications in a principled way.&lt;/p></description></item><item><title>Publication</title><link>https://mhicks.me/papers/pierce20carbon.html</link><pubDate>Sat, 11 Oct 2025 16:07:06 -0400</pubDate><guid>https://mhicks.me/papers/pierce20carbon.html</guid><description>&lt;p>&lt;font size="+1">&lt;b>Conferences in an Era of Expensive Carbon&lt;/b>.
-Benjamin Pierce, Michael Hicks, Crista Lopes, and Jens Palsberg.
-&lt;em>Communications of the ACM&lt;/em>, March 2020.
-Preprint at &lt;a href="https://www.cs.umd.edu/~mwh/papers/co2acm.pdf">
-&lt;a href="https://www.cs.umd.edu/~mwh/papers/co2acm.pdf" target="_blank" rel="noopener">https://www.cs.umd.edu/~mwh/papers/co2acm.pdf&lt;/a>&lt;/a>.&lt;/font>&lt;p>Air travel is a significant source of greenhouse gas emissions when tallied per traveler. This means that for many scientists, travel to conferences may be a substantial or even dominant part of their individual contribution to climate change. What should ACM do, in recognition of this situation? Two years ago, SIGPLAN convened an ad hoc Climate Committee to research this question; we are its members. After investigating many options and intensive and wide-ranging discussions, we are putting forward two concrete proposals. First, all ACM conferences should publicly account for the greenhouse gases emitted as a result of putting them on. Second, ACM should put a price on carbon in conference budgets, to create pressure on organizers to reduce their footprints.&lt;p>[ &lt;a href="https://cacm.acm.org/magazines/2020/3/243024-conferences-in-an-era-of-expensive-carbon/abstract">http&lt;/a> ]
-&lt;a name="pierce20carbon">&lt;/a>&lt;pre>
-@article{pierce20carbon,
-author = {Benjamin Pierce and Michael Hicks and Crista Lopes and Jens Palsberg},
-title = {Conferences in an Era of Expensive Carbon},
-journal = {Communications of the {ACM}},
-month = mar,
-year = 2020,
-note = {Preprint at \url{https://www.cs.umd.edu/~mwh/papers/co2acm.pdf}}
-}
-&lt;/pre>&lt;/p></description></item><item><title>Publication</title><link>https://mhicks.me/papers/ran19sqire.html</link><pubDate>Sat, 11 Oct 2025 16:07:06 -0400</pubDate><guid>https://mhicks.me/papers/ran19sqire.html</guid><description>&lt;p>&lt;font size="+1">&lt;b>Verified Optimization in a Quantum Intermediate Representation&lt;/b>.
-Kesha Hietala, Robert Rand, Shih-Han Hung, Xiaodi Wu, and Michael
-Hicks, June 2019.
-Extended abstract appeared at QPL 2019.&lt;/font>&lt;p>
-We present sqire, a low-level language for quantum computing and verification. sqire uses a global register of quantum bits, allowing easy compilation to and from existing `quantum assembly&amp;rsquo; languages and simplifying the verification process. We demonstrate the power of sqire as an intermediate representation of quantum programs by verifying a number of useful optimizations, and we demonstrate sqire&amp;rsquo;s use as a tool for general verification by proving several quantum programs correct.&lt;/p></description></item><item><title>Publication</title><link>https://mhicks.me/papers/rand19qplperspective.html</link><pubDate>Sat, 11 Oct 2025 16:07:06 -0400</pubDate><guid>https://mhicks.me/papers/rand19qplperspective.html</guid><description>&lt;p>&lt;font size="+1">&lt;b>Formal Verification vs. Quantum Uncertainty&lt;/b>.
+application code, and 21% of the code overall (when counting LWeb too).&lt;/p></description></item><item><title>Publication</title><link>https://mhicks.me/papers/rand19qplperspective.html</link><pubDate>Sat, 11 Oct 2025 16:07:06 -0400</pubDate><guid>https://mhicks.me/papers/rand19qplperspective.html</guid><description>&lt;p>&lt;font size="+1">&lt;b>Formal Verification vs. Quantum Uncertainty&lt;/b>.
 Robert Rand, Kesha Hietala, and Michael Hicks.
 In Benjamin S. Lerner, Rastislav Bodík, and Shriram
 Krishnamurthi, editors, &lt;em>3rd Summit on Advances in Programming Languages
 (SNAPL 2019)&lt;/em>, volume 136 of &lt;em>Leibniz International Proceedings in
 Informatics (LIPIcs)&lt;/em>, pages 12:1&amp;ndash;12:11, Dagstuhl, Germany, May 2019.
 Schloss Dagstuhl&amp;ndash;Leibniz-Zentrum fuer Informatik.&lt;/font>&lt;p>
-Quantum programming is hard: Quantum programs are necessarily probabilistic and impossible to examine without disrupting the execution of a program. In response to this challenge, we and a number of other researchers have written tools to verify quantum programs against their intended semantics. &lt;em>This is not enough.&lt;/em> Verifying an idealized semantics against a real world quantum program doesn&amp;rsquo;t allow you to confidently predict the program&amp;rsquo;s output. In order to have verification that works, you need both an error semantics related to the hardware at hand (this is necessarily low level) and certified compilation to the that same hardware. Once we have these two things, we can talk about an approach to quantum programming where we start by writing and verifying programs at a high level, attempt to verify properties of the compiled code, and repeat as necessary.&lt;/p></description></item><item><title>Publication</title><link>https://mhicks.me/papers/rastogi16wysstar.html</link><pubDate>Sat, 11 Oct 2025 16:07:06 -0400</pubDate><guid>https://mhicks.me/papers/rastogi16wysstar.html</guid><description>&lt;p>&lt;font size="+1">&lt;b>Wys&lt;sup>&lt;em>&lt;/sup>: A Verified Language Extension for Secure Multi-Party
-Computations&lt;/b>.
-Aseem Rastogi, Nikhil Swamy, and Michael Hicks.
-Technical Report abs/1711.06467, CoRR, November 2017.&lt;/font>&lt;p>
-Secure multi-party computation (MPC) enables a set of mutually
-distrusting parties to cooperatively compute, using a cryptographic
-protocol, a function over their private data.
-This paper presents Wys&lt;sup>&lt;/em>&lt;/sup>, a new domain-specific language (DSL)
-implementation for
-writing MPCs. Wys&lt;sup>&lt;em>&lt;/sup> is a
-&lt;em>Verified, Domain-Specific Integrated Language Extension&lt;/em>
-(VDSILE), a new kind of embedded DSL hosted in F&lt;sup>&lt;/em>&lt;/sup>, a
-full-featured, verification-oriented programming language.
-Wys&lt;sup>&lt;em>&lt;/sup> source programs are
-essentially F&lt;sup>&lt;/em>&lt;/sup> programs written against an MPC library, meaning
-that the programmers can use F&lt;sup>&lt;em>&lt;/sup>&amp;rsquo;s logic to verify the correctness
-and security properties of their programs. To reason about the
-distributed semantics of these programs, we formalize a deep
-embedding of Wys&lt;sup>&lt;/em>&lt;/sup>, also in F&lt;sup>&lt;em>&lt;/sup>. We mechanize the necessary
-metatheory to prove that the properties verified for the Wys&lt;sup>&lt;/em>&lt;/sup>
-source programs carry over to the distributed, multi-party
-semantics. Finally, we use F&lt;sup>&lt;em>&lt;/sup>&amp;rsquo;s extraction mechanism to
-extract an interpreter that we have proved matches this semantics,
-yielding a verified implementation. Indeed, Wys&lt;sup>&lt;/em>&lt;/sup> is the first
-DSL to enable formal verification of source MPC programs, and also the
-first MPC DSL to provide a verified implementation.
-With Wys&lt;sup>*&lt;/sup> we have implemented several MPC protocols, including
-private set intersection, joint median, and an MPC-based card dealing
-application, and have verified their security and correctness.&lt;/p></description></item><item><title>Publication</title><link>https://mhicks.me/papers/ruef15bibifiNW.html</link><pubDate>Sat, 11 Oct 2025 16:07:06 -0400</pubDate><guid>https://mhicks.me/papers/ruef15bibifiNW.html</guid><description>&lt;p>&lt;font size="+1">&lt;b>Build it, break it, fix it: Competing to build secure systems&lt;/b>.
+Quantum programming is hard: Quantum programs are necessarily probabilistic and impossible to examine without disrupting the execution of a program. In response to this challenge, we and a number of other researchers have written tools to verify quantum programs against their intended semantics. &lt;em>This is not enough.&lt;/em> Verifying an idealized semantics against a real world quantum program doesn&amp;rsquo;t allow you to confidently predict the program&amp;rsquo;s output. In order to have verification that works, you need both an error semantics related to the hardware at hand (this is necessarily low level) and certified compilation to the that same hardware. Once we have these two things, we can talk about an approach to quantum programming where we start by writing and verifying programs at a high level, attempt to verify properties of the compiled code, and repeat as necessary.&lt;/p></description></item><item><title>Publication</title><link>https://mhicks.me/papers/ruef15bibifiNW.html</link><pubDate>Sat, 11 Oct 2025 16:07:06 -0400</pubDate><guid>https://mhicks.me/papers/ruef15bibifiNW.html</guid><description>&lt;p>&lt;font size="+1">&lt;b>Build it, break it, fix it: Competing to build secure systems&lt;/b>.
 Andrew Ruef and Michael Hicks.
 &lt;em>The Next Wave&lt;/em>, 21(1):19&amp;ndash;23, 2015.&lt;/font>&lt;p> We have a long legacy of failing to build secure
 systems; can a coding competition give us insight
@@ -6062,29 +6091,7 @@ domains listed above. Our most complete example, which illustrates
 the expressive power of our system, proves that ML programs
 rewritten by our algorithm to use the information flow monad are
 equivalent to programs in FlowCaml, a domain-specific information
-flow tracking language.&lt;/p></description></item><item><title>Publication</title><link>https://mhicks.me/papers/trilla20probprog.html</link><pubDate>Sat, 11 Oct 2025 16:07:06 -0400</pubDate><guid>https://mhicks.me/papers/trilla20probprog.html</guid><description>&lt;p>&lt;font size="+1">&lt;b>Probabilistic Abstract Interpretation: Sound Inference and Application to
-Privacy&lt;/b>.
-Jose Manuel Calderón Trilla, Michael Hicks, Stephen Magill, Piotr
-Mardziel, and Ian Sweet.
-In Gilles Barthe, Joost-Pieter Katoen, and Alexandra Silva, editors,
-&lt;em>Foundations of Probabilistic Programming&lt;/em>, chapter 11, pages 361&amp;ndash;389.
-Cambridge University Press, November 2020.&lt;/font>&lt;p>
-Bayesian probability models uncertain knowledge and learning from observations. As a defining feature of optimal adversarial behaviour, Bayesian reasoning forms the basis of safety properties in contexts such as privacy and fairness. Probabilistic programming is a convenient implementation of Bayesian reasoning but the adversarial setting imposes obstacles to its use: approximate inference can underestimate adversary knowledge and exact inference is impractical in cases covering large state spaces.&lt;p>
-By abstracting distributions, the semantics of a probabilistic language, and inference, jointly termed &lt;em>probabilistic abstract interpretation&lt;/em>, we demonstrate adversary models both approximate and sound.&lt;p>
-We apply the techniques to build a privacy protecting monitor and describe how to trade off the precision and computational cost in its implementation all the while remaining sound with respect to privacy risk bounds.&lt;p>[ &lt;a href="https://www.cambridge.org/core/books/foundations-of-probabilistic-programming/819623B1B5B33836476618AC0621F0EE">http&lt;/a> ]
-&lt;a name="trilla20probprog">&lt;/a>&lt;pre>
-@incollection{trilla20probprog,
-title = {Probabilistic Abstract Interpretation: Sound Inference and Application to Privacy},
-booktitle = {Foundations of Probabilistic Programming},
-author = {Jose Manuel Calder'{o}n Trilla and Michael Hicks and Stephen Magill and Piotr Mardziel and Ian Sweet},
-editor = {Gilles Barthe and Joost-Pieter Katoen and Alexandra Silva},
-chapter = 11,
-pages = {361&amp;ndash;389},
-month = nov,
-year = 2020,
-publisher = {Cambridge University Press}
-}
-&lt;/pre>&lt;/p></description></item><item><title>Publication</title><link>https://mhicks.me/papers/votipka19bibifiqual.html</link><pubDate>Sat, 11 Oct 2025 16:07:06 -0400</pubDate><guid>https://mhicks.me/papers/votipka19bibifiqual.html</guid><description>&lt;p>&lt;font size="+1">&lt;b>Understanding security mistakes developers make: Qualitative analysis from
+flow tracking language.&lt;/p></description></item><item><title>Publication</title><link>https://mhicks.me/papers/votipka19bibifiqual.html</link><pubDate>Sat, 11 Oct 2025 16:07:06 -0400</pubDate><guid>https://mhicks.me/papers/votipka19bibifiqual.html</guid><description>&lt;p>&lt;font size="+1">&lt;b>Understanding security mistakes developers make: Qualitative analysis from
 Build It, Break It, Fix It&lt;/b>.
 Daniel Votipka, Kelsey Fulton, James Parker, Matthew Hou, Michelle L.
 Mazurek, and Michael Hicks.
@@ -6107,28 +6114,7 @@ least common: only 21% of projects introduced such an error.
 Conversely, vulnerabilities arising from a misunderstanding
 of security concepts were significantly more common, appearing in 78% of projects. Our results have implications for
 improving secure-programming APIs, API documentation,
-vulnerability-finding tools, and security education.&lt;/p></description></item><item><title>Publication</title><link>https://mhicks.me/papers/votipka20bibifilogin.html</link><pubDate>Sat, 11 Oct 2025 16:07:06 -0400</pubDate><guid>https://mhicks.me/papers/votipka20bibifilogin.html</guid><description>&lt;p>&lt;font size="+1">&lt;b>Build It, Break It, Fix It Contests: Motivated Developers Still Make
-Security Mistakes&lt;/b>.
-Daniel Votipka, Kelsey R. Fulton, James Parker, Matthew Hou,
-Michelle L. Mazurek, and Michael Hicks.
-&lt;em>;login;&lt;/em>, 45(4), winter 2020.&lt;/font>&lt;p>
-Secure software development is a challenging task requiring consideration of many possible threats and mitigations. We reviewed code submitted by 94 teams in a secure-programming contest designed to mimic real-world constraints—correctness, performance, and security. We found that the competitors, many of whom were experienced programmers and had just completed a 24-week cybersecurity course sequence with specific instruction on secure coding and cryptography, still introduced several vulnerabilities (182 across all teams), mostly due to misunderstandings of security concepts. We explain our methodology, discuss trends in the types of vulnerabilities introduced, and offer suggestions for avoiding the kinds of problems we encountered.&lt;p>[ &lt;a href="https://www.usenix.org/publications/login/winter2020/votipka">http&lt;/a> ]
-&lt;a name="votipka20bibifilogin">&lt;/a>&lt;pre>
-@article{votipka20bibifilogin,
-title = {Build It, Break It, Fix It Contests: Motivated Developers Still Make Security Mistakes},
-journal = {;login;},
-month = {winter},
-year = 2020,
-volume = {45},
-number = {4},
-author = {Daniel Votipka and Kelsey R. Fulton and James Parker and Matthew Hou and Michelle L. Mazurek and Michael Hicks}
-}
-&lt;/pre>&lt;/p></description></item><item><title>Publication</title><link>https://mhicks.me/papers/zhang23fuzzoptions.html</link><pubDate>Sat, 11 Oct 2025 16:07:06 -0400</pubDate><guid>https://mhicks.me/papers/zhang23fuzzoptions.html</guid><description>&lt;p>&lt;font size="+1">&lt;b>Fuzzing Configurations of Program Options&lt;/b>.
-Zenong Zhang, George Klees, Eric Wang, Michael Hicks, and Shiyi Wei.
-&lt;em>ACM Transactions on Software Engineering and Methodology
-(TOSEM)&lt;/em>, 32(2), March 2023.
-A shorter version appeared at the 2022 Fuzzing Workshop.&lt;/font>&lt;p>
-While many real-world programs are shipped with configurations to enable/disable functionalities, fuzzers have mostly been applied to test single configurations of these programs. In this work, we first conduct an empirical study to understand how program configurations affect fuzzing performance. We find that limiting a campaign to a single configuration can result in failing to cover a significant amount of code. We also observe that different program configurations contribute differing amounts of code coverage, challenging the idea that each one can be efficiently fuzzed individually. Motivated by these two observations, we propose ConfigFuzz , which can fuzz configurations along with normal inputs. ConfigFuzz transforms the target program to encode its program options within part of the fuzzable input, so existing fuzzers&amp;rsquo; mutation operators can be reused to fuzz program configurations. We instantiate ConfigFuzz on six configurable, common fuzzing targets, and integrate their executions in FuzzBench. In our evaluation, ConfigFuzz outperforms two baseline fuzzers in four targets, while the results are mixed in the other targets due to program size and configuration space. We also analyze the options fuzzed by ConfigFuzz and how they affect the performance.&lt;/p></description></item><item><title>Publication</title><link>https://mhicks.me/papers/zhou23fatpointers.html</link><pubDate>Sat, 11 Oct 2025 16:07:06 -0400</pubDate><guid>https://mhicks.me/papers/zhou23fatpointers.html</guid><description>&lt;p>&lt;font size="+1">&lt;b>Fat Pointers for Temporal Memory Safety of C&lt;/b>.
+vulnerability-finding tools, and security education.&lt;/p></description></item><item><title>Publication</title><link>https://mhicks.me/papers/zhou23fatpointers.html</link><pubDate>Sat, 11 Oct 2025 16:07:06 -0400</pubDate><guid>https://mhicks.me/papers/zhou23fatpointers.html</guid><description>&lt;p>&lt;font size="+1">&lt;b>Fat Pointers for Temporal Memory Safety of C&lt;/b>.
 Jie Zhou, John Criswell, and Michael Hicks.
 In &lt;em>Proceedings of the ACM Conference on Object-Oriented
 Programming Languages, Systems, and Applications (OOPSLA)&lt;/em>, April 2023.&lt;/font>&lt;p>

@@ -1,96 +1,114 @@
 <!DOCTYPE html><html lang="en" dir="ltr"><head><meta charset="UTF-8"/><meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1"/><meta name="viewport" content="width=device-width,initial-scale=1,shrink-to-fit=no"/><meta name="generator" content="Hugo 0.148.2"/><title>Publications |</title><meta property="twitter:site" content="@michael_w_hicks"/><meta property="twitter:creator" content="@michael_w_hicks"/><meta name="description" content="A modern, beautiful, and easily configurable blog theme for Hugo."/><meta property="og:site_name" content=""/><meta property="og:title" content="Publications | "/><meta property="og:description" content="A modern, beautiful, and easily configurable blog theme for Hugo."/><meta property="og:type" content="website"/><meta property="og:url" content="https://mhicks.me/papers/"/><meta property="og:locale" content="en"/><meta property="og:image" content="https://mhicks.me/img/papillons.jpg"/><meta property="twitter:card" content="summary_large_image"/><meta name="twitter:image" content="https://mhicks.me/img/papillons.jpg"/><meta itemprop="name" content="Publications"/><meta itemprop="description" content="A modern, beautiful, and easily configurable blog theme for Hugo."/><meta itemprop="datePublished" content="2025-10-11T16:07:06-04:00"/><meta itemprop="dateModified" content="2025-10-11T16:07:06-04:00"/><!--[if IE]&gt;&lt;script src=//html5shiv.googlecode.com/svn/trunk/html5.js&gt;&lt;/script&gt;&lt;![endif]--><link rel="shortcut icon" href="" type="image/x-icon"/><link rel="icon" href="" type="image/x-icon"/><link rel="alternate" type="application/rss+xml" href="https://mhicks.me/papers/index.xml" title=""/><link rel="stylesheet" href="/style.main.min.129935e7290b9fca1e691d1b7d25003ef8437926f81bf341d7654b4a9aa42ffb.css" integrity="sha256-Epk15ykLn8oeaR0bfSUAPvhDeSb4G/NB12VLSpqkL/s=" media="screen"/><script src="/panelset.min.ed1ac24b6e16f4e2481e3d1d098ae66f5bc77438aef619e6e266d8ac5b00dc72.js" type="text/javascript"></script><script src="/main.min.f3557139a19a73c40c3108b6302a28f27b1c34f3306c920221b3f006123e37ce.js" type="text/javascript"></script></head><body><div class="grid-container"><header class="site-header pt4 pb2 mb4 bb b--transparent ph5 headroom z-max" role="banner"><nav class="site-nav db dt-l w-100" role="navigation"><a class="site-brand db dtc-l v-mid link no-underline w-100 w-33-l tc tl-l" href="https://mhicks.me/" title="Home"><i class="fas fa-home fa-2x"></i></a><div class="site-links db dtc-l v-mid w-100 w-47-l tc tr-l mt3 mt0-l ttu tracked"><a class="link f6 f5-l dib pv1 ph2" href="/about/" title="About Mike">About</a><div class="dropdown dib"><a class="link f6 f5-l dib pv1 ph2" href="/research/" title="Research">Research ▾</a><div class="dropdown-menu"><a class="dropdown-item db link pv2 ph3" href="/papers/mwh.html" title="Publications">Publications</a>
 <a class="dropdown-item db link pv2 ph3" href="/research/" title="Projects, Service">Projects, Service</a></div></div><div class="dropdown dib"><a class="link f6 f5-l dib pv1 ph2" href="/courses/" title="Teaching">Teaching ▾</a><div class="dropdown-menu"><a class="dropdown-item db link pv2 ph3" href="/courses/cis-5000/" title="Software Foundations">Current Course</a>
 <a class="dropdown-item db link pv2 ph3" href="/courses/" title="All Courses">All Courses</a></div></div><a class="link f6 f5-l dib pv1 ph2" href="/blog/" title="Blog">Blog</a>
-<a class="link f6 f5-l dib pv1 ph2" href="/talks/" title="Talks">Talks</a></div></nav></header><main class="page-main pa4" role="main"><section class="blog-intro mw7 center mb5"><h2 class="f2 f1-ns lh-solid tc center fw4">Publications</h2></section><section class="blog-content mw7 center"><article class="mv4 mv5-l bb"><div class="measure-wide center mb4 mb5-l"><header><h1 class="f3 mt0 mb2 lh-title underline fw4"><a href="/papers/rose04dynamic.html" class="db">Publication</a></h1></header><p class="lh-copy mb4"></p><p><font size="+1"><b>Dynamic Inference of Polymorphic Lock Types</b>.
-James Rose, Nikhil Swamy, and Michael Hicks.
-In <em>Proceedings of the ACM Conference on Principles of
-Distributed Computing (PODC) Workshop on Concurrency and Synchronization in
-Java Programs (CSJP)</em>, pages 18–25, July 2004.</font></p><p>We present an approach for automatically proving the absence of race
-conditions in multi-threaded Java programs, using a combination of
-dynamic and static analysis. The program in question is instrumented
-so that when executed it will gather information about locking
-relationships. This information is then fed to our tool, FindLocks,
-that generates annotations needed to type check the program using the
-Race-Free Java type system. Our approach
-extends existing inference algorithms by being fully
-context-sensitive. We describe the design and implementation of our
-approach, and our experience applying the tool to a variety of Java
-programs. In general, we have found the approach works well, but has
-trouble scaling to large programs, which require extensive testing for
-full coverage.</p><p></p><footer></footer></div></article><article class="mv4 mv5-l bb"><div class="measure-wide center mb4 mb5-l"><header><h1 class="f3 mt0 mb2 lh-title underline fw4"><a href="/papers/rastogi14wysteriaTR.html" class="db">Publication</a></h1></header><p class="lh-copy mb4"></p><p><font size="+1"><b>Wysteria: A Programming Language for Generic, Mixed-Mode Multiparty
-Computations (extended version)</b>.
-Aseem Rastogi, Matthew A. Hammer, and Michael Hicks.
-Technical Report CS-TR-5034, Department of Computer Science, the
-University of Maryland, College Park, May 2014.</font></p><p>In a Secure Multiparty Computation (SMC), mutually distrusting parties use cryptographic techniques to cooperatively compute over their private data; in the process each party learns only explicitly revealed outputs. In this paper, we present Wysteria, a high-level programming language for writing SMCs. As with past languages, like Fairplay, Wysteria compiles secure computations to circuits that are executed by an underlying engine. Unlike past work, Wysteria provides support for mixed-mode programs, which combine local, private computations with synchronous SMCs. Wysteria complements a standard feature set with built-in support for secret shares and with wire bundles, a new abstraction that supports generic n-party computations. We have formalized Wysteria, its refinement type system, and its operational semantics. We show that Wysteria programs have an easy-to-understand single-threaded interpretation and prove that this view corresponds to the actual multi-threaded semantics. We also prove type soundness, a property we show has security ramifications, namely that information about one party’s data can only be revealed to another via (agreed upon) secure computations. We have implemented Wysteria, and used it to program a variety of interesting SMC protocols from the literature, as well as several new ones. We find that Wysteria’s performance is competitive with prior approaches while making programming far easier, and more trustworthy.</p><p></p><footer></footer></div></article><article class="mv4 mv5-l bb"><div class="measure-wide center mb4 mb5-l"><header><h1 class="f3 mt0 mb2 lh-title underline fw4"><a href="/papers/rastogi14wysteria.html" class="db">Publication</a></h1></header><p class="lh-copy mb4"></p><p><font size="+1"><b>Wysteria: A Programming Language for Generic, Mixed-Mode Multiparty
-Computations</b>.
-Aseem Rastogi, Matthew A. Hammer, and Michael Hicks.
-In <em>Proceedings of the IEEE Symposium on Security and Privacy
-(Oakland)</em>, May 2014.</font></p><p>In a Secure Multiparty Computation (SMC), mutually distrusting
-parties use cryptographic techniques to cooperatively compute over
-their private data; in the process each party learns only explicitly
-revealed outputs. In this paper, we present Wysteria, a high-level
-programming language for writing SMCs. As with past languages, like
-Fairplay, Wysteria compiles secure computations to circuits that
-are executed by an underlying engine. Unlike past work, Wysteria
-provides support for <em>mixed-mode</em> programs, which combine
-local, private computations with synchronous SMCs. Wysteria
-complements a standard feature set with built-in support for secret
-shares and with <em>wire bundles</em>, a new abstraction that supports
-generic <em>n</em>-party computations. We have formalized Wysteria, its
-refinement type system, and its operational semantics. We
-show that Wysteria programs have an easy-to-understand
-single-threaded interpretation and prove that this view corresponds
-to the actual multi-threaded semantics. We also prove type
-soundness, a property we show has security ramifications, namely
-that information about one party’s data can only be revealed to
-another via (agreed upon) secure computations. We have implemented
-Wysteria, and used it to program a variety of interesting SMC
-protocols from the literature, as well as several new ones. We find
-that Wysteria’s performance
-is competitive with prior approaches while making
-programming far easier, and more trustworthy.</p><p></p><footer></footer></div></article><article class="mv4 mv5-l bb"><div class="measure-wide center mb4 mb5-l"><header><h1 class="f3 mt0 mb2 lh-title underline fw4"><a href="/papers/rastogi13knowledge.html" class="db">Publication</a></h1></header><p class="lh-copy mb4"></p><p><font size="+1"><b>Knowledge Inference for Optimizing Secure Multi-party Computation</b>.
-Aseem Rastogi, Piotr Mardziel, Matthew Hammer, and Michael Hicks.
-In <em>Proceedings of the ACM SIGPLAN Workshop on Programming
-Languages and Analysis for Security (PLAS)</em>, June 2013.</font></p><p>In secure multi-party computation, mutually distrusting parties
-cooperatively compute functions of their private data; in the process,
-they only learn certain results as per the protocol (e.g., the final
-output).
-The realization of these protocols uses cryptographic techniques to
-avoid leaking information between the parties.
-A protocol for a secure computation can sometimes be optimized without
-changing its security guarantee:
-when the parties can use their private data and the revealed output to
-infer the values of other data, then this other data need not be
-concealed from them via cryptography.</p><p>In the context of automatically optimizing secure multi-party
-computation, we define two related problems, <em>knowledge
-inference</em> and <em>constructive knowledge inference</em>.
-In both problems, we attempt to automatically discover when and if
-intermediate variables used in a protocol will (eventually) be known
-to the parties involved in the computation.
-Provably-known variables offer optimization opportunities.</p><p>We formally state the problem of knowledge inference (and its
-constructive variant); we describe our solutions, which are built atop
-existing, standard technology such as SMT solvers.
-We show that our approach is sound, and further, we
-characterize the completeness properties enjoyed by our approach.
-We have implemented our approach, and present a preliminary experimental evaluation.</p><p></p><footer></footer></div></article><article class="mv4 mv5-l bb"><div class="measure-wide center mb4 mb5-l"><header><h1 class="f3 mt0 mb2 lh-title underline fw4"><a href="/papers/pratikakis11locksmith.html" class="db">Publication</a></h1></header><p class="lh-copy mb4"></p><p><font size="+1"><b>Locksmith: Practical Static Race Detection for C</b>.
-Polyvios Pratikakis, Jeffrey S. Foster, and Michael Hicks.
+<a class="link f6 f5-l dib pv1 ph2" href="/talks/" title="Talks">Talks</a></div></nav></header><main class="page-main pa4" role="main"><section class="blog-intro mw7 center mb5"><h2 class="f2 f1-ns lh-solid tc center fw4">Publications</h2></section><section class="blog-content mw7 center"><article class="mv4 mv5-l bb"><div class="measure-wide center mb4 mb5-l"><header><h1 class="f3 mt0 mb2 lh-title underline fw4"><a href="/papers/swamy05experience.html" class="db">Publication</a></h1></header><p class="lh-copy mb4"></p><p><font size="+1"><b>Safe Manual Memory Management in Cyclone</b>.
+Nikhil Swamy, Michael Hicks, Greg Morrisett, Dan Grossman, and Trevor
+Jim.
+<em>Science of Computer Programming (SCP)</em>, 62(2):122–144, October
+2006.
+Special issue on memory management. Expands ISMM conference paper of
+the same name.</font></p><p>The goal of the Cyclone project is to investigate how to make a
+low-level C-like language safe. Our most difficult challenge has
+been providing programmers control over memory management while
+retaining safety. This paper describes our experience trying
+to integrate and use effectively two previously-proposed, safe
+memory-management mechanisms: statically-scoped regions and tracked
+pointers. We found that these typing mechanisms can be combined to
+build alternative memory-management abstractions, such as reference
+counted objects and arenas with dynamic lifetimes, and thus provide
+a flexible basis. Our experience—porting C programs and device
+drivers, and building new applications for resource-constrained
+systems—confirms that experts can use these features to improve
+memory footprint and sometimes to improve throughput when used
+instead of, or in combination with, conservative garbage collection.</p><p></p><footer></footer></div></article><article class="mv4 mv5-l bb"><div class="measure-wide center mb4 mb5-l"><header><h1 class="f3 mt0 mb2 lh-title underline fw4"><a href="/papers/subramanian09jvolve.html" class="db">Publication</a></h1></header><p class="lh-copy mb4"></p><p><font size="+1"><b>Dynamic Software Updates: A VM-Centric Approach</b>.
+Suriya Subramanian, Michael Hicks, and Kathryn S. McKinley.
+In <em>Proceedings of the ACM Conference on Programming Language
+Design and Implementation (PLDI)</em>, pages 1–12, June 2009.</font></p><p>Software evolves to fix bugs and add features. Stopping and restarting
+programs to apply changes is inconvenient and often costly. Dynamic
+software updating (DSU) addresses this problem by updating programs while
+they execute, but existing DSU systems for managed languages do not support
+many updates that occur in practice and are inefficient. This paper
+presents the design and implementation of Jvolve, a DSU-enhanced Java VM.
+Updated programs may add, delete, and replace fields and methods anywhere
+within the class hierarchy. Jvolve implements these updates by adding to
+and coordinating VM classloading, just-in-time compilation, scheduling,
+return barriers, on-stack replacement, and garbage collection. Jvolve is
+safe: its use of bytecode verification and VM thread synchronization
+ensures that an update will always produce type-correct executions. Jvolve
+is flexible: it can support 20 of 22 updates to three open-source
+programs—Jetty web server, JavaEmailServer, and CrossFTP server—based
+on actual releases occurring over 1 to 2 years. Jvolve is efficient:
+performance experiments show that incurs no overhead during steady-state
+execution. These results demonstrate that this work is a significant step
+towards practical support for dynamic updates in virtual machines for
+managed languages.</p><p>[ <a href="https://mhicks.me/papers/jvolve.pdf">.pdf</a> ]
+<a name="subramanian09jvolve"></a></p><pre>@inproceedings{subramanian09jvolve,
+author = {Suriya Subramanian and Michael Hicks and Kathryn S. McKinley},
+title = {Dynamic Software Updates: A {VM}-Centric Approach},
+booktitle = {Proceedings of the {ACM} Conference on Programming Language Design and Implementation (PLDI)},
+month = jun,
+year = 2009,
+pages = {1–12}
+}
+</pre><p></p><p></p><footer></footer></div></article><article class="mv4 mv5-l bb"><div class="measure-wide center mb4 mb5-l"><header><h1 class="f3 mt0 mb2 lh-title underline fw4"><a href="/papers/StoyleHBSN06.html" class="db">Publication</a></h1></header><p class="lh-copy mb4"></p><p><font size="+1"><b><em>Mutatis Mutandis</em>: Safe and Flexible Dynamic Software Updating (full
+version)</b>.
+Gareth Stoyle, Michael Hicks, Gavin Bierman, Peter Sewell, and Iulian
+Neamtiu.
 <em>ACM Transactions on Programming Languages and Systems
-(TOPLAS)</em>, 33(1):Article 3, January 2011.</font></p><p>Locksmith is a static analysis tool for automatically detecting
-data races in C programs. In this paper, we describe each of
-Locksmith’s component analyses precisely, and present systematic
-measurements that isolate interesting tradeoffs between precision
-and efficiency in each analysis. Using a benchmark suite comprising
-standalone applications and Linux device drivers totaling more than
-200,000 lines of code, we found that a simple no-worklist strategy
-yielded the most efficient interprocedural dataflow analysis; that
-our sharing analysis was able to determine that most locations are
-thread-local, and therefore need not be protected by locks; that
-modeling C structs and void pointers precisely is key to both
-precision and efficiency; and that context-sensitivity yields a much
-more precise analysis, though with decreased scalability. Put
-together, our results illuminate some of the key engineering
-challenges in building Locksmith and data race detection analyses
-in particular, and constraint-based program analyses in general.</p><p></p><footer></footer></div></article><div class="list-pagination w-100"><ul class="paginate list pl0 tc dt w-100 ma0"><li class="dtc w-25 tl v-mid"><a href="/papers/page/8/" class="previous pa2 db fw6" aria-label="Previous">← Newer</a></li><li class="dtc w-50 v-mid"><span class="page_number fw6 f7 ttu tracked">9 of 43</span></li><li class="dtc w-25 tr v-mid"><a href="/papers/page/10/" class="next pa2 db fw6" aria-label="Next">Older →</a></li></ul></div></section></main><footer class="site-footer pv4 bt b--transparent ph5" role="contentinfo"><nav class="db dt-l w-100"><p class="site-copyright f7 db dtc-l v-mid w-100 w-33-l tc tl-l pv2 pv0-l mv0 lh-copy">© 2026 Michael Hicks
+(TOPLAS)</em>, 29(4), August 2007.
+Full version of POPL 05 paper.</font></p><p>This paper presents Proteus, a core calculus that models dynamic
+software updating, a service for fixing bugs and adding features to a
+running program. Proteus permits a program’s type structure to change
+dynamically but guarantees the updated program remains type-correct by
+ensuring a property we call “con-freeness.” We show how con-freeness
+can be enforced dynamically, and how it can be approximated via a
+novel static analysis. This analysis can be used to assess the
+implications of a program’s structure on future updates, to make
+update success more predictable. We have implemented Proteus for C,
+and briefly discuss our implementation, which we have tested on
+several well-known programs.</p><p></p><footer></footer></div></article><article class="mv4 mv5-l bb"><div class="measure-wide center mb4 mb5-l"><header><h1 class="f3 mt0 mb2 lh-title underline fw4"><a href="/papers/StoyleHBSN05.html" class="db">Publication</a></h1></header><p class="lh-copy mb4"></p><p><font size="+1"><b><em>Mutatis Mutandis</em>: Safe and Flexible Dynamic Software Updating</b>.
+Gareth Stoyle, Michael Hicks, Gavin Bierman, Peter Sewell, and Iulian
+Neamtiu.
+In <em>Proceedings of the ACM Conference on Principles of
+Programming Languages (POPL)</em>, pages 183–194, January 2005.</font></p><p>Dynamic software updates can be used to fix bugs or add features to a
+running program without downtime. Essential for some applications and
+convenient for others, low-level dynamic updating support has been
+used for many years. However, there is little high-level
+understanding that would support programmers in writing dynamic
+updates effectively.</p><p>In an effort to bridge this gap, we present a formal calculus called
+Proteus for modeling dynamic software updating in C-like languages
+that is flexible, safe, and predictable. Proteus supports dynamic
+updates to functions (even those that are active) and types, allowing
+on-line evolution to match source-code evolution as we have observed
+it in practice. All updates are provably type-safe and
+<em>representation-consistent</em>, meaning that only one version of a given
+type may exist in the program at any time, simplifying reasoning and
+avoiding unintuitive copy-based semantics. Finally, Proteus’s novel
+and efficient static <em>updateability analysis</em> allows a programmer to
+automatically prove that an update is independent of the on-line
+program state, and thus predict it will not fail dynamically. Proteus
+admits a straightforward implementation, and we sketch how it could be
+extended to more advanced language features including threads.</p><p></p><footer></footer></div></article><article class="mv4 mv5-l bb"><div class="measure-wide center mb4 mb5-l"><header><h1 class="f3 mt0 mb2 lh-title underline fw4"><a href="/papers/srivatsa12mobility.html" class="db">Publication</a></h1></header><p class="lh-copy mb4"></p><p><font size="+1"><b>Deanonymizing Mobility Traces: Using a Social Network as a Side-Channel</b>.
+Mudhakar Srivatsa and Michael Hicks.
+In <em>Proceedings of the ACM Conference on Computer and
+Communications Security (CCS)</em>, October 2012.</font></p><p>Location-based services, which employ data from
+smartphones, vehicles, etc., are growing in popularity.<br/>To reduce the threat that shared location data poses to a user’s
+privacy, some services anonymize or obfuscate this data.
+In this paper, we show these methods can be effectively defeated: a
+set of location traces can be deanonymized given an easily
+obtained social network graph.
+The key idea of our approach is that a user may be identified by those she
+meets: a <em>contact graph</em> identifying meetings between
+anonymized users in a set of traces can be structurally correlated
+with a social network graph, thereby identifying anonymized
+users. We demonstrate the effectiveness of our approach using three
+real world datasets: University of St Andrews mobility trace and
+social network (27 nodes each), SmallBlue contact trace and Facebook
+social network (125 nodes), and Infocom 2006 bluetooth contact
+traces and conference attendees’ DBLP social network (78 nodes). Our
+experiments show that 80% of users are identified
+precisely, while only 8% are identified incorrectly, with the
+remainder mapped to a small set of users.</p><p></p><footer></footer></div></article><div class="list-pagination w-100"><ul class="paginate list pl0 tc dt w-100 ma0"><li class="dtc w-25 tl v-mid"><a href="/papers/page/8/" class="previous pa2 db fw6" aria-label="Previous">← Newer</a></li><li class="dtc w-50 v-mid"><span class="page_number fw6 f7 ttu tracked">9 of 43</span></li><li class="dtc w-25 tr v-mid"><a href="/papers/page/10/" class="next pa2 db fw6" aria-label="Next">Older →</a></li></ul></div></section></main><footer class="site-footer pv4 bt b--transparent ph5" role="contentinfo"><nav class="db dt-l w-100"><p class="site-copyright f7 db dtc-l v-mid w-100 w-33-l tc tl-l pv2 pv0-l mv0 lh-copy">© 2026 Michael Hicks
 <span class="middot-divider"></span>
 Made with <span xmlns:dct="http://purl.org/dc/terms/" property="dct:title"><a xmlns:dct="http://purl.org/dc/terms/" href="https://github.com/hugo-apero/" rel="dct:source">Hugo Apéro</a></span>.<br/>Based on <span xmlns:dct="http://purl.org/dc/terms/" property="dct:title"><a xmlns:dct="http://purl.org/dc/terms/" href="https://github.com/formspree/blogophonic-hugo" rel="dct:source">Blogophonic</a></span> by <a xmlns:cc="http://creativecommons.org/ns#" href="https://formspree.io" property="cc:attributionName" rel="cc:attributionURL">Formspree</a>.</p><div class="site-social-links db dtc-l v-mid w-100 w-33-l tc pv2 pv0-l mv0"><div class="social-icon-links" aria-hidden="true"><a class="link dib h1 w1 ml0 mr2 f6 o-90 glow" href="https://www.linkedin.com/in/michael-hicks-a053311/" title="linkedin" target="_blank" rel="me noopener"><i class="fab fa-linkedin fa-lg fa-fw"></i>
 </a><a class="link dib h1 w1 ml0 mr2 f6 o-90 glow" href="https://github.com/mwhicks1" title="github" target="_blank" rel="me noopener"><i class="fab fa-github fa-lg fa-fw"></i>
