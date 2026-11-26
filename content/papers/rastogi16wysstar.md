@@ -35,7 +35,7 @@ With Wys<sup>*</sup> we have implemented several MPC protocols, including
 private set intersection, joint median, and an MPC-based card dealing
 application, and have verified their security and correctness.
 <p>[&nbsp;<a href="http://arxiv.org/abs/1711.06467">arXiv</a>&nbsp;| 
-<a href="https://arxiv.org/abs/1711.06467">http</a>&nbsp;]
+<a href="https://arxiv.org/abs/1711.06467">https</a>&nbsp;]
 <a name="rastogi16wysstar"></a><pre>
 @techreport{rastogi16wysstar,
   author = {Aseem Rastogi and Nikhil Swamy and Michael Hicks},

@@ -17,3 +17,6 @@ hugo.darwin
 hugo.linux
 
 # End of https://www.toptal.com/developers/gitignore/api/hugo
+
+# Symlink to ~/Documents/CV, a separate repo (bibliography + paper-page pipeline)
+/CV

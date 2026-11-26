@@ -36,7 +36,7 @@ url: /papers/saur15strider.html
   year = 2015,
   issn = {1097-024X},
   doi = {10.1002/spe.2332},
-  opturl = {https://mhicks.me/papers/cstrider.pdf}
+  opturl = {<a href="https://mhicks.me/papers/cstrider.pdf">https://mhicks.me/papers/cstrider.pdf</a>}
 }
 </pre>
 

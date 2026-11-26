@@ -41,7 +41,7 @@ url: /papers/alvim17strat.html
   of prior knowledge 
   (e.g., by using distributions of even higher order) 
   is needed to soundly quantify the vulnerability of the secret.
-<p>[&nbsp;<a href="https://arxiv.org/abs/1701.04174">http</a>&nbsp;]
+<p>[&nbsp;<a href="https://arxiv.org/abs/1701.04174">https</a>&nbsp;]
 <a name="alvim17strat"></a><pre>
 @inproceedings{alvim17strat,
   author = {M\'{a}rio S. Alvim and Piotr Mardziel and Michael Hicks},

@@ -11,7 +11,7 @@ url: /papers/ran19sqire.html
  Extended abstract appeared at QPL 2019.</font><p>
 We present sqire, a low-level language for quantum computing and verification. sqire uses a global register of quantum bits, allowing easy compilation to and from existing `quantum assembly' languages and simplifying the verification process. We demonstrate the power of sqire as an intermediate representation of quantum programs by verifying a number of useful optimizations, and we demonstrate sqire's use as a tool for general verification by proving several quantum programs correct.
   <p>[&nbsp;<a href="http://arxiv.org/abs/1904.06319">arXiv</a>&nbsp;| 
-<a href="https://arxiv.org/abs/1904.06319">http</a>&nbsp;]
+<a href="https://arxiv.org/abs/1904.06319">https</a>&nbsp;]
 <a name="ran19sqire"></a><pre>
 @misc{ran19sqire,
   author = {Kesha Hietala and Robert Rand and Shih-Han Hung and Xiaodi Wu and Michael Hicks},

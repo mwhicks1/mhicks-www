@@ -1644,6 +1644,16 @@ toward meeting this challenge.
 <h3><u>Quantum Computation</u></h3>
 
 <span style="font-style:italic">
+<p>Quantum computers promise dramatic speedups for some problems, but
+quantum programs are hard to get right: their behavior is
+probabilistic, their state cannot be inspected without disturbing it,
+and the hardware is scarce and noisy.  I have explored how programming
+languages and formal verification can help, developing verified
+compilers and optimizers for quantum circuits, a formally certified
+implementation of Shor's factoring algorithm, and languages that unify
+quantum and classical computation.
+</p>
+<p></p>
 </span>
 
 <table>
@@ -1834,6 +1844,14 @@ toward meeting this challenge.
 <h3><u>Testing and Verification</u></h3>
 
 <span style="font-style:italic">
+<p>Testing and formal verification are complementary routes to
+confidence that software does what it should.  I have worked on making
+fuzz testing more effective and evaluating it more rigorously, on
+property-based testing and its foundations, and on using
+verification-aware languages like Dafny and Lean to build and evolve
+high-assurance systems, such as the Cedar authorization language.
+</p>
+<p></p>
 </span>
 
 <table>
@@ -2480,6 +2498,12 @@ violations of atomicity.  </p> <p></p>
 <h3><u>User Interfaces</u></h3>
 
 <span style="font-style:italic">
+<p>Tools are only as useful as they are usable.  I have explored how to
+present the results of static analysis so that programmers can triage
+them efficiently, and how to structure event-driven user interface code
+in JavaScript using arrows.
+</p>
+<p></p>
 </span>
 
 <table>

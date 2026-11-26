@@ -11,7 +11,7 @@ url: /papers/hietala21qproof.html
  In <em>Proceedings of the Conference on Interative Theorem Proving
   (ITP)</em>, June 2021.</font><p>
 As quantum computing steadily progresses from theory to practice, programmers are faced with a common problem: How can they be sure that their code does what they intend it to do? This paper presents encouraging results in the application of mechanized proof to the domain of quantum programming in the context of the SQIR development. It verifies the correctness of a range of a quantum algorithms including Simon's algorithm, Grover's algorithm and quantum phase estimation, a key component of Shor's algorithm. In doing so, it aims to highlight both the successes and challenges of formal verification in the quantum context and motivate the theorem proving community to target quantum computing as an application domain.
-  <p>[&nbsp;<a href="https://arxiv.org/abs/2010.01240">http</a>&nbsp;]
+  <p>[&nbsp;<a href="https://arxiv.org/abs/2010.01240">https</a>&nbsp;]
 <a name="hietala21qproof"></a><pre>
 @inproceedings{hietala21qproof,
   title = {Proving Quantum Programs Correct},

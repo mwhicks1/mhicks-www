@@ -29,7 +29,7 @@ url: /papers/klees2018fuzzeval.html
                   assessments. We conclude with some guidelines that
                   we hope will help improve experimental evaluations
                   of fuzz testing algorithms, making reported results
-                  more robust.<p>[&nbsp;<a href="https://arxiv.org/abs/1808.09700">http</a>&nbsp;]
+                  more robust.<p>[&nbsp;<a href="https://arxiv.org/abs/1808.09700">https</a>&nbsp;]
 <a name="klees2018fuzzeval"></a><pre>
 @inproceedings{klees2018fuzzeval,
   author = {George T. Klees and Andrew Ruef and Benjamin Cooper and Shiyi Wei and Michael Hicks},

@@ -24,7 +24,7 @@ url: /papers/darais20obliv.html
   state of the art oblivious algorithms and data structures. We prove
   that &lambda;<sub>obliv</sub>'s type system enforces obliviousness and show that it is
   expressive enough to typecheck advanced tree-based oblivious RAMs.
-<p>[&nbsp;<a href="https://arxiv.org/abs/1711.09305">http</a>&nbsp;]
+<p>[&nbsp;<a href="https://arxiv.org/abs/1711.09305">https</a>&nbsp;]
 <a name="darais20obliv"></a><pre>
 @inproceedings{darais20obliv,
   title = {A Language for Probabilistically Oblivious Computation},

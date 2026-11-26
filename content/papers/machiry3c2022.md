@@ -33,7 +33,7 @@ url: /papers/machiry3c2022.html
   to be effective at inferring checked pointer types, and experience
   with previously and newly ported code finds 3C works well when
   combined with human-driven refactoring.
-<p>[&nbsp;<a href="https://dl.acm.org/doi/10.1145/3527322">http</a>&nbsp;]
+<p>[&nbsp;<a href="https://dl.acm.org/doi/10.1145/3527322">https</a>&nbsp;]
 <a name="machiry3c2022"></a><pre>
 @inproceedings{machiry3c2022,
   title = {{C} to {Checked C} by {3C}},

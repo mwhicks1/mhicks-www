@@ -11,7 +11,7 @@ url: /papers/ng26pbt.html
  Technical Report abs/2611.21058, CoRR, November 2026.</font><p>
 As the property-based testing community strives to automate challenging parts of the process away from users --- in particular, the construction of generators --- it is critical that we can clearly state what it means for that automation to be correct. We present a new framework for PBT, implemented in the Lean theorem prover, that provides a more solid foundation to build on. Our generators are interpretable: interpreted one way, they can be run efficiently as programs that sample randomness; and interpreted another way, they enable a wide range of correctness proofs, including proofs about distributions that other foundational PBT models do not support. We evaluate our framework extensively, with both small and large benchmarks and case studies, arguing that the extra power brought by distributional proofs is practically important for the next generation of generator automation.
   <p>[&nbsp;<a href="http://arxiv.org/abs/2611.21058">arXiv</a>&nbsp;| 
-<a href="https://arxiv.org/abs/2611.21058">http</a>&nbsp;]
+<a href="https://arxiv.org/abs/2611.21058">https</a>&nbsp;]
 <a name="ng26pbt"></a><pre>
 @techreport{ng26pbt,
   title = {Underpinning Property-Based Testing},
