@@ -36,6 +36,26 @@ on <a href = "https://dblp.org/pid/h/MichaelWHicks.html">DBLP</a>, and <a href =
 </td>
 </tr>
 </table>
+<h3>2026</h3>
+
+<p><span style="font-size: 85%">Technical Reports</span><p>
+
+
+<table style="font-size: 85%">
+
+<tr valign="top">
+<td align="right" class="bibtexnumber">
+[<a name="ng26pbt"><a href="ng26pbt.html">1</a></a>]
+</td>
+<td class="bibtexitem">
+<b>Underpinning Property-Based Testing</b>.
+ Ernest Ng, Segev&nbsp;Elazar Mittelman, Joshua&nbsp;M. Cohen, Katherine Hough,
+  Michael Hicks, and Harrison Goldstein.
+ Technical Report abs/2611.21058, CoRR, November 2026.
+
+</td>
+</tr>
+</table>
 <h3>2025</h3>
 
 
